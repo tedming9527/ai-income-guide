@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f9f2">
+<meta name="description" content="AI 个人变现指南。比较 32 条国内外路径、12 个公开市场样本，试算停更 90 天、外包接单和 Mac mini 算力出租的真实成本。">
+<meta name="referrer" content="no-referrer"><title>AI 收入指南 · 一个人的变现路径、收益与风险</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%2300674c'/%3E%3Cpath d='M7 16L18 10L29 16V24L18 29L7 24Z' fill='%23f5fcf9'/%3E%3Ccircle cx='23' cy='9' r='4' fill='%23ffd35c'/%3E%3C/svg%3E">
+<style>*{box-sizing:border-box}
+:root{--ink:#142f29;--green:#006e50;--paper:#f8f9f2;--muted:#566861;--edge:#dce4dd;--mint:#e0f5e9;--dark:#103e33;--orange:#ffcb5c}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.32;text-wrap:balance}h2{font-size:clamp(26px,2.25vw,34px);letter-spacing:-.9px;font-weight:720}h3{font-size:20px}p{color:var(--muted);text-wrap:pretty}
+button,input,select{font:inherit;color:inherit;background:transparent;border:none;margin:0;padding:0;min-width:0}a,button,select,summary{cursor:pointer;touch-action:manipulation}a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #e7a114;outline-offset:4px}button,a,select{transition:background .16s,color .16s,border-color .16s,box-shadow .16s,transform .16s}strong{color:var(--ink)}
+.wrap{width:min(1160px,89%);margin:auto}.skip{position:fixed;left:-200vw;top:0}.skip:focus{left:0;padding:12px;z-index:10;background:white}
+header{position:sticky;top:0;z-index:5;background:rgba(248,249,242,.96);border-bottom:1px solid var(--edge);backdrop-filter:blur(12px)}
+.bar,nav,.brand,.btn,.buttons,.eyebrow,.title,.search,.filters,.selectors,.tabs,.more,.tagline,.row,.footrow,.outputs,footer .wrap{display:flex;align-items:center}
+.bar,.title,.filters,.footrow,.outputs,footer .wrap{justify-content:space-between;gap:18px}
+.bar{min-height:70px}.brand{font-size:21px;font-weight:760;letter-spacing:-.5px;gap:10px;color:var(--ink);white-space:nowrap}.brand:hover,nav a:hover,.btn:hover{text-decoration:none}.brand svg{width:36px;height:36px}
+nav{gap:clamp(18px,2.7vw,42px)}nav a{position:relative;color:#38524a;font-weight:540;font-size:15px;padding:22px 0;white-space:nowrap}nav a:hover,nav .active{color:var(--green)}nav .active:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:3px;background:var(--green)}
+.stamp{font-size:13px;color:#52665e;letter-spacing:.25px;font-variant-numeric:tabular-nums}.hero{display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:2.6%;padding-block:clamp(40px,4.1vw,68px) clamp(44px,4.6vw,72px)}
+.eyebrow{color:var(--green);font-size:14px;font-weight:650;gap:10px;letter-spacing:1px}.eyebrow i{width:9px;height:9px;border-radius:50%;background:#099864;box-shadow:0 0 0 4px #daf0e2;margin-left:4px}
+h1{font-size:clamp(47px,4.9vw,71px);letter-spacing:-.05em;font-weight:790;line-height:1.18;margin:17px 0 22px}
+h1 em{position:relative;font-style:normal;color:var(--green);white-space:nowrap}h1 em svg{width:48%;height:15px;position:absolute;bottom:-5px;left:28%;z-index:-1}
+.intro p{max-width:30em;font-size:clamp(16px,1.27vw,18px);line-height:1.82}.buttons{gap:14px;margin-top:27px;flex-wrap:wrap}
+.btn{font-size:15px;font-weight:610;padding:12px 21px;justify-content:center;gap:10px;border:1px solid #b8cbc1;border-radius:10px;background:#fff;line-height:1.5;color:var(--ink);width:fit-content}
+.ico{display:inline-block;vertical-align:middle;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex-shrink:0}
+.btn:hover,select:hover,.tabs button:hover{background:#eef7f0;border-color:#97b3a4}.btn.primary,.tabs .chosen,.tabs .chosen:hover{background:var(--green);color:white;border-color:var(--green)}
+.btn.primary:hover{background:#09533d}.machine{display:block;width:100%;max-width:544px;margin:auto}.area{padding:60px 0 64px}.area.white{background:#fff;border-block:1px solid var(--edge)}#paths{padding-top:44px}.title{margin-bottom:25px}.title p{margin-top:8px;font-size:15px}
+.search{border:1px solid #cbd7d0;gap:10px;min-height:44px;padding:8px 14px;border-radius:10px;width:264px;color:var(--muted)}.search input{font-size:15px;width:100%;outline:0}.search:focus-within,.inbox:focus-within{border-color:var(--green);box-shadow:0 0 0 3px var(--mint)}input::placeholder{color:#718079}
+.filters{margin-bottom:21px;flex-wrap:wrap}.tabs,.selectors{gap:9px;flex-wrap:wrap}.tabs button,select{background:white;border:1px solid var(--edge);font-size:14px;line-height:1.5;padding:8px 15px;border-radius:40px;color:#3d554e;font-weight:540}select{padding:8px 11px;border-radius:9px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}.card,.risk article{border:1px solid var(--edge);background:#fff;border-radius:16px;text-align:left;padding:23px;display:flex;flex-direction:column}.card:hover{border-color:#8cb4a2;transform:translateY(-3px);box-shadow:0 8px 23px #1646310c}.tagline{gap:9px;font-size:13px;color:#516860;font-weight:520}.tagline .iconbox{width:38px;height:38px;border-radius:11px;background:#ddf3e6;color:#007855;display:grid;place-items:center}.iconbox .ico{width:23px;height:23px}
+.g数字商品 .iconbox{background:#fff1cc;color:#8b5b0b}.g接单 .iconbox{background:#e4edff;color:#3555a0}.g内容 .iconbox{background:#ffe9df;color:#a84427}.g授权 .iconbox{background:#ebe8fc;color:#644898}.g算力 .iconbox{background:#e3eef4;color:#235477}
+.tagline b{margin-left:auto;font-size:22px;font-weight:420;color:var(--green);line-height:1}.card h3{margin:15px 0 7px;letter-spacing:-.4px}.card p{font-size:15px;flex:1}.footrow{margin-top:20px;padding-top:15px;border-top:1px solid #e7ece8;font-size:13px;width:100%;justify-content:flex-start;color:var(--muted);gap:18px}.footrow strong{margin-left:4px}.good{color:var(--green)}.warn{color:#9c5315}.more{justify-content:center;margin-top:24px;gap:18px}.more span,.hint{font-size:14px;color:var(--muted)}.more:empty{display:none}
+.explain{border-top:1px solid var(--edge);padding-top:18px;margin-top:26px;font-size:15px}.explain+.explain{margin-top:17px}summary{font-weight:600}summary::marker{color:var(--green)}.explain p{margin-top:10px}.empty{padding:32px;background:var(--paper);text-align:center;border-radius:12px;grid-column:1/-1}.empty button,.textbtn{color:var(--green);font-size:15px;font-weight:610;white-space:nowrap}
+.tablewrap{border:1px solid var(--edge);border-radius:16px;overflow:hidden;background:white}.row{display:grid;grid-template-columns:1.18fr .77fr 1.18fr 1.28fr 24px;gap:14px;width:100%;text-align:left;padding:16px 22px;font-size:15px}.row+.row{border-top:1px solid #e8ede9}.rowhead{background:#eef2eb;color:var(--muted);font-size:14px;padding-block:13px;font-weight:560}.row .ico{color:var(--green)}button.row:hover{background:#f4fcf7}.row strong{font-weight:620}.row small{font-size:14px;color:var(--muted)}.hint{margin-top:20px}.more:has([hidden]:only-child){display:none}
+.model,.macrow,.play{display:grid;gap:32px;grid-template-columns:1.15fr 1fr;margin-top:24px}.model form{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;align-content:start}.model label{min-width:0;font-size:14px;display:block;color:#3e554e;font-weight:530}.inbox{display:flex;align-items:center;gap:3px;margin-top:5px;padding:9px 10px;border:1px solid #d1dbd3;border-radius:8px;background:#fff}.inbox input{width:100%;outline:none;color:var(--ink);font-variant-numeric:tabular-nums;font-weight:610;font-size:16px;appearance:textfield}.inbox input::-webkit-inner-spin-button{appearance:none}.inbox small{white-space:nowrap;font-size:13px;color:#60736b}.formdesc{grid-column:1/-1;font-size:14px;padding-top:6px}.model aside,.dark{background:var(--dark);padding:26px 30px;border-radius:17px;color:white}.model aside p,.dark p{color:#d5e7de;font-size:14px}.model aside h3{font-size:15px;font-weight:500}.total{font-weight:680;color:#a4efc3;font-size:clamp(28px,3vw,42px);letter-spacing:-.8px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;line-height:1.48;margin:5px 0 15px}.total.neg{color:#ffdb88}.outputs{border-top:1px solid #ffffff30;padding:8px 0;font-size:15px;flex-wrap:wrap;gap:3px}.outputs b{font-weight:620;overflow-wrap:anywhere}.model aside p{margin-top:12px}.model aside.invalid{background:#743e20}
+.macrow{grid-template-columns:.78fr 1.46fr;gap:46px;align-items:start}.dark{padding:34px}.dark h3{font-size:25px;margin:16px 0 12px}.dark .ico{color:#9ee7bf;width:42px;height:42px}.dark .btn{margin-top:24px}.dark .btn .ico{color:currentColor;width:19px;height:19px}.dark p{line-height:1.9;font-size:16px}
+.readlist article+article{margin-top:21px;padding-top:21px;border-top:1px solid var(--edge)}.readlist small{font-size:13px;background:#f3eacb;padding:4px 8px;margin-left:5px;border-radius:6px;color:#725114;font-weight:530;display:inline-block;vertical-align:middle}.readlist p,.risk p{font-size:15px;margin:9px 0 7px}.readlist a,.risk a,.hint a,.explain a{font-size:14px;font-weight:570}
+.risk article{display:block;background:#f1f9f3;border-color:#d9ecdf}.risk article:nth-child(2){background:#fffaec;border-color:#f3e6bf}.risk article:nth-child(3){background:#fff5f0;border-color:#f3ded4}.risk article:nth-child(2) .eyebrow{color:#8e540a}.risk article:nth-child(3) .eyebrow{color:#a8361d}.risk article i{background:currentColor;box-shadow:none;margin-left:0}.risk h3{margin-top:13px}.risk p{margin-bottom:15px;color:#41534e}.subsection{margin-top:54px}.play{gap:50px;grid-template-columns:1fr 1fr;margin-bottom:36px}.play p,.play li{margin-top:12px;font-size:15px;color:var(--muted)}.play ol{padding-left:20px;margin:0}.play li::marker{color:var(--green);font-weight:650}footer .wrap{padding:28px 0;color:var(--muted);font-size:14px}
+dialog{color:var(--ink);width:min(590px,94%);border:0;padding:0;background:#fff;border-radius:20px;max-height:88dvh;overscroll-behavior:contain;box-shadow:0 24px 90px #082d2455}body:has(dialog[open]){overflow:hidden}dialog::backdrop{background:#102f28a3;backdrop-filter:blur(3px)}#info{padding:32px}#exit{position:absolute;top:18px;right:18px;background:#f0f5f0;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}#exit:hover{background:var(--mint)}#info h2{font-size:26px;margin:18px 0 8px}#info h3{font-size:16px;margin:20px 0 5px}#info p{font-size:15px}#info .source{font-size:14px;display:block;margin:20px 0 0;padding-top:15px;border-top:1px solid var(--edge)}#info .buttons{margin-top:15px}#info .tagline{margin-right:35px}
+[hidden]{display:none!important}
+
+@media(max-width:1050px){
+.wrap{width:91%}.stamp{display:none}.btn{padding:11px 16px}.hero{grid-template-columns:1.1fr 1fr;gap:0}.grid{gap:14px}.card,.risk article{padding:17px}.title{flex-wrap:wrap}.model{gap:20px;grid-template-columns:1.25fr 1fr}.model form{gap:12px}.model aside,.dark{padding:22px}.macrow{gap:24px}.model label{font-size:13px}
+}
+@media(max-width:850px){
+nav{gap:17px}nav a{font-size:14px}.brand{font-size:18px}.brand svg{width:31px}.hero{grid-template-columns:1fr .84fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.risk article:last-child{grid-column:1/-1}.model,.macrow{grid-template-columns:1fr}.model label{font-size:14px}.selects,.filters{gap:13px}.readlist{margin-top:7px}.model aside{padding:24px}.tabs button{padding:8px 12px}.play{gap:22px}.row{padding:14px;gap:8px;font-size:14px}.area{padding:44px 0}
+}
+@media(max-width:720px){
+html{scroll-padding-top:99px}.wrap{width:90%}.bar{display:grid;grid-template-columns:1fr auto;padding-top:10px;gap:3px}.stamp{display:block;font-size:11px}.brand{font-size:17px;gap:7px}.brand svg{width:29px;height:29px}nav{grid-column:1/-1;grid-row:2;overflow:auto;scrollbar-width:none;gap:21px}nav::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}nav a{font-size:14px;padding:10px 0}nav .active:after{bottom:0}.hero{display:flex;flex-direction:column;padding:33px 0 20px;align-items:stretch}.eyebrow{font-size:13px}h1{font-size:clamp(40px,11.4vw,60px);margin:15px 0 18px;line-height:1.2}.intro p{font-size:15px;max-width:none;line-height:1.72}.buttons{gap:10px;margin-top:21px}.btn{font-size:14px;gap:7px;padding:11px 15px}h1 em svg{height:11px;bottom:-4px}.art{width:min(86%,330px);margin:17px auto 0}.title{display:block;margin-bottom:18px}.title p{font-size:14px}.search{margin-top:18px;width:100%}.title .tabs,.textbtn{margin-top:13px}.grid{grid-template-columns:1fr}.card,.risk article{padding:19px}.filters{margin-bottom:16px;display:block}.selectors{margin-top:13px}.tabs{gap:7px}.tabs button,select{padding:7px 11px;font-size:13px}select{flex:1}.card h3{font-size:19px;margin-top:13px}.footrow{margin-top:15px;padding-top:12px}.area,#paths{padding:32px 0 36px}.more{gap:12px;margin-top:17px}.more span{font-size:13px}.explain{margin-top:21px;font-size:14px}.play{grid-template-columns:1fr}.model form{grid-template-columns:1fr 1fr}.model{margin-top:19px}.inbox{padding:8px}.model aside{padding:20px}.model label{font-size:13px}.formdesc{font-size:13px}.rowhead{display:none}.row{grid-template-columns:1fr auto 20px;gap:3px;padding:15px 13px}.row strong{grid-column:1;grid-row:1}.row small{grid-column:2;justify-self:end;grid-row:1;font-size:12px}.row span{grid-column:1/3;font-size:13px;color:var(--muted)}.row .ico{grid-row:1/4;grid-column:3}.macrow{gap:22px}.dark h3{font-size:22px}.dark p{font-size:15px}.readlist h3{font-size:18px}.readlist small{font-size:12px}.subsection{margin-top:36px}#info{padding:23px}#info h2{font-size:23px}.hint,footer .wrap{font-size:13px}footer .wrap{gap:7px;flex-wrap:wrap}
+}
+@media(max-width:400px){nav{gap:15px}nav a{font-size:13px}.btn{padding:11px 12px;font-size:13px}.buttons{gap:8px}.btn .ico{width:16px}h2{font-size:23px}.model label{font-size:12px}.tabs button{padding-inline:10px}.outputs{font-size:14px}.model aside{padding:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{html{scroll-padding:0}.area,.hero{padding:20px 0}header{position:static}.art,nav,.buttons,.filters,.search,.more,.textbtn,#casefilter,#modes,footer{display:none}.hero{display:block}h1{font-size:35px}.grid{grid-template-columns:1fr 1fr}.card,.row,.model,.risk article{break-inside:avoid}.dark,.model aside{print-color-adjust:exact}}
+</style></head>
+<body id="top">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="logo" viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="11" fill="#006b4c"/><path d="M8 21 20 27 32 21V26L20 32 8 26Z" fill="#a1dec5"/><path d="M8 17 20 11 32 17 20 23Z" fill="#fffef1"/><circle cx="28" cy="10" r="4.5" fill="#ffd061" stroke="#006b4c" stroke-width="1.6"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="calc" viewBox="0 0 24 24"><rect x="4.5" y="2" width="15" height="20" rx="2"/><path d="M8 6h8m-8 5h.3m3.6 0h.3m3.6 0h.3M8 14.5h.3m3.6 0h.3m3.6 0v3.4M8 18h.3m3.6 0h.3"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="工具" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="17" rx="2"/><path d="M3 8.5h18M7 6h.1M10 6h.1m0 6-2.5 2.5L10 17m4-5 2.5 2.5L14 17"/></symbol>
+<symbol id="数字商品" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5v4"/></symbol>
+<symbol id="接单" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4q0-1 1-1h6q1 0 1 1v3M2 12q10 4 20 0m-10 1v3"/></symbol>
+<symbol id="内容" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 8 6 4-6 4Z"/></symbol>
+<symbol id="授权" viewBox="0 0 24 24"><path d="M14 20H4V3h16v8M8 7h8m-8 4h4m4 6-1 5 3-2 3 2-1-5"/><circle cx="18" cy="15" r="3.2"/></symbol>
+<symbol id="算力" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9Zm0-4V2m6 3V2m0 17v3m-6-3v3M5 9H2m3 6H2m17-6h3m-3 6h3"/></symbol>
+</svg>
+<a href="#paths" class="skip">跳至变现路径</a>
+<header><div class="wrap bar"><a href="#top" class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>AI 收入指南</a>
+<nav aria-label="主要导航"><a href="#paths">变现路径</a><a href="#cases">市场样本</a><a href="#math">收益试算</a><a href="#mac">算力出租</a><a href="#rules">风险红黄线</a></nav>
+<span class="stamp">更新于 2026.12.30</span></div></header>
+<main>
+<section class="wrap hero">
+<div class="intro"><div class="eyebrow"><i></i>个人创作者研究手册</div>
+<h1>关掉电脑后，<br><em>还能有收入<span>吗？</span><svg aria-hidden="true" viewBox="0 0 168 14" preserveAspectRatio="none"><path d="M4 11Q73 -1 163 6" fill="none" stroke="#ffc445" stroke-width="6" stroke-linecap="round"/></svg></em></h1>
+<p>可以，前提是旧作品还能被找到，买家能自助付款和使用。对比 32 条 AI 变现路径，算清每一单要花多少钱和时间。</p>
+<div class="buttons"><a class="btn primary" href="#paths">探索变现路径 <svg class="ico"><use href="#down"/></svg></a><a class="btn" href="#math"><svg class="ico"><use href="#calc"/></svg>试算我的收益</a></div></div>
+<div class="art"><svg class="machine" viewBox="0 0 544 372" fill="none" role="img" aria-label="桌面小电脑把一份原创作品交付给不同买家，旁边摆着金币">
+<defs>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.05" fill="#76978b" opacity=".41"/></pattern>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0v5" stroke="#215247" stroke-width="1.7"/></pattern>
+<linearGradient id="sheetFill" x1=".1" y1=".1" x2=".8" y2=".95"><stop stop-color="#fffff7"/><stop offset="1" stop-color="#f6f7e9"/></linearGradient>
+<linearGradient id="caseFill" x1="0" x2="1"><stop stop-color="#d0ebd8"/><stop offset="1" stop-color="#99d6b8"/></linearGradient>
+<g id="coin" stroke-linejoin="round" stroke-width="2.4" stroke="#143f35">
+<path d="M-37 0v9a37 18 0 0 0 74 0V0" fill="#e7952c"/>
+<path d="M-30 10v9m6-7v9m7-7v9m7-6v9m7-8v9m8-9v9m7-10v8m8-10v9m6-12v9m6-12v8" stroke-width="1.5"/>
+<ellipse rx="37" ry="18" fill="#ffca56"/><ellipse rx="28" ry="12" stroke="#ab661d" stroke-width="1.35"/>
+<path d="m-5-7 5 6 13-4M0-1l-6 8M-9-1l16 3M-13 2l17 3" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<g id="spark"><path d="M0-19Q2-2 15 0Q2 2 0 19Q-2 2-15 0Q-2-2 0-19Z" stroke="#133f34" stroke-width="2.2" fill="#ffcf56"/></g>
+</defs>
+<rect x="20" y="14" width="505" height="338" fill="url(#dots)"/>
+<g stroke="#3c7661" stroke-width="2.1" stroke-dasharray="5 7" stroke-linecap="round"><path d="M154 128C65 101 24 148 63 183L144 221M361 67C449 28 513 78 452 143L403 180"/><path d="M161 256C73 276 146 359 252 317L431 247"/></g>
+<g stroke="#123e34" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
+<path d="M122 214 277 156Q290 151 305 158L451 225Q479 237 453 250L290 321Q273 328 255 320L112 253Q78 235 122 214" fill="#125c4a" stroke="none" opacity=".12"/>
+<path d="M104 180 246 126Q265 117 283 126L436 184 436 228Q436 241 420 248L276 309Q257 316 237 307L114 250Q99 243 99 228V190Z" fill="#288561"/>
+<path d="M99 191 251 252V311Q244 311 231 305L114 251Q99 245 99 231Z" fill="#94d1ad" stroke="none"/>
+<path d="M99 191V230Q99 245 114 251L236 307Q257 317 276 309L420 248Q436 241 436 228V186"/>
+<path d="M111 174 253 118Q267 111 287 118L421 171Q453 184 421 200L274 262Q255 270 234 261L110 204Q84 190 111 174Z" fill="url(#caseFill)"/>
+<path d="m276 266 148-62q8-3 10-8" stroke="#72c49f" stroke-width="3.5"/>
+<path d="M114 213V238l44 20v-25z" fill="url(#hatch)" stroke-width="1.5"/>
+<path d="m266 277 89-37m-89 47 89-37" stroke="#154b3b" stroke-width="3.7"/>
+<path d="M240 279v12" stroke-width="3"/>
+<path d="M171 173 297 125l82 35-126 54z" fill="#0d4336"/>
+<path d="M163 185 253 224 388 165" stroke="#fffef1" stroke-width="3.5"/>
+<path d="M190 171 295 128V46L190 86z" fill="#ffd673"/>
+<path d="M173 156 167 59 276 21l12 125-93 34Z" fill="#55b889"/>
+<path d="M205 178 193 71l111-43 16 146-65 28z" fill="#c1ead3"/>
+<path d="m225 191-5-109 92-36 33 14 3 111-95 39z" fill="url(#sheetFill)"/>
+<path d="m312 46 1 25 32-11z" fill="#6ac798"/>
+<path d="M239 97 286 79M240 107 321 76" stroke-width="4"/>
+<path d="m241 129 32-12m-31 22 19-7m-18 17 29-11m-29 23 19-7" stroke-width="2.2" stroke="#5f9079"/>
+<path d="m289 137 1 18 10-4-1-18Zm18-20 1 31 10-4-1-31Zm18-20 1 44 10-4-1-44Z" fill="#23966d" stroke-width="2"/>
+<path d="m285 125 25-28 8 1 12-15m-9 4 9-4v9" stroke-width="2.4"/>
+<path d="M226 193 253 205l95-40v7l-95 39-27-12" fill="#133f34" stroke="none"/>
+<path d="M141 241 223 279" stroke-width="10" stroke="#113b30"/>
+<path d="M145 242 220 277q-12 33-67 52l-78-38q51-15 70-49Z" fill="#fffef1"/>
+<path d="m139 259 47 22m-56-15 30 14m-40-8 45 21" stroke="#497a65" stroke-width="2.3"/>
+<path d="m75 291 78 38" stroke-dasharray="4 5"/>
+<ellipse cx="390" cy="240" rx="6" ry="8" fill="#ffe18b" transform="rotate(17 390 240)"/>
+<g transform="translate(110 95) rotate(-12)"><circle r="30" fill="#0b6249"/><circle cx="-3" cy="-4" r="29" fill="#f7fbef"/><path d="m-16-6 9 11L10-15" stroke-width="6" stroke="#0e835e"/></g>
+</g>
+<use href="#coin" x="401" y="297"/><use href="#coin" x="401" y="287"/><use href="#coin" x="401" y="277"/><use href="#coin" x="401" y="267"/><use href="#coin" x="348" y="315"/>
+<g transform="translate(449 118) rotate(22)"><ellipse cx="4" cy="0" rx="28" ry="35" fill="#f0a336" stroke="#123e34" stroke-width="2.7"/><ellipse rx="27" ry="35" fill="#ffd469" stroke="#123e34" stroke-width="2.7"/><ellipse rx="20" ry="27" stroke="#b56c21" stroke-width="1.4"/><path d="m-10-13 10 14 10-14M0 1v16M-8 1H8M-8 8H8" stroke="#16392f" stroke-width="3.5" stroke-linecap="round"/></g>
+<use href="#spark" x="384" y="62"/><use href="#spark" x="64" y="221"/><use href="#spark" transform="translate(484 219) scale(.7)"/><use href="#spark" transform="translate(139 40) scale(.55)"/>
+</svg>
+</div></section>
+<noscript>请启用浏览器 JavaScript，以查看路径、市场样本和交互计算。所有计算都在本地完成。</noscript>
+<section class="area white" id="paths"><div class="wrap">
+<div class="title"><div><h2>找到适合你的变现路径</h2><p>按目标筛选，点开查看收款条件、AI 分工和风险。</p></div>
+<label class="search"><svg class="ico"><use href="#find"/></svg><input id="query" type="search" placeholder="搜索平台或关键词" aria-label="搜索平台或关键词"></label></div>
+<div class="filters"><div id="goals" class="tabs" role="group" aria-label="按目标筛选"></div>
+<div class="selectors"><select id="region" aria-label="选择市场"><option value="">全部市场</option><option>国内</option><option>海外</option></select><select id="category" aria-label="选择类型"><option value="">全部类型</option><option>数字商品</option><option>内容</option><option>工具</option><option>接单</option><option>授权</option><option>算力</option></select></div></div>
+<div id="board" class="grid"></div><div class="more"><button class="btn" id="next"></button><span id="status" aria-live="polite"></span></div>
+<details class="explain"><summary>如何理解难度、持续性和暂缓？</summary><p>按中国大陆个人、已有一台日常电脑、没有现成团队评估。难度看首单前的资格、获客和制作成本。持续性看停止上新后，旧品能否自助成交，以及后续还需逐单投入多少时间。高持续性仍可能零销量。暂缓表示收款、资格或设备条件还有关键疑点。</p><p>这是研究判断。表中“国内”和“海外”标示主要平台市场，实际准入取决于本人身份、所在地和账户状态。示例均需另核平台权限。</p></details>
+</div></section>
+<section class="area" id="cases"><div class="wrap">
+<div class="title"><div><h2>买家愿意为什么付钱？</h2><p>12 个公开样本，区分购买、评论、预算和取消记录。</p></div><div id="casefilter" class="tabs" role="group" aria-label="按样本类型筛选"></div></div>
+<div class="tablewrap"><div id="market"></div></div>
+<div class="more"><button id="allcases" class="btn">展开全部样本</button></div>
+<p class="hint">本次抽查中，DCloud 有 29 个可辨认购买人数的样本，其中 8 个显示零购买。样本按用途挑选，不能外推全站成功率。点击行查看原始页面、证据局限与可借鉴的做法。</p>
+</div></section>
+<section class="area white" id="math"><div class="wrap">
+<div class="title"><div><h2>这笔收入，值得投入时间吗？</h2><p>把示例改成自己的数据。所有试算都在当前浏览器完成。</p></div><button id="reset" class="textbtn">恢复示例值</button></div>
+<div id="modes" class="tabs" role="group" aria-label="试算方式"></div>
+<div class="model"><form id="inputs" onsubmit="return false"></form><aside id="result" aria-live="polite"></aside></div>
+<details class="explain" id="formula"><summary>查看试算公式和假设</summary><div id="notes"></div></details>
+</div></section>
+<section class="area" id="mac"><div class="wrap"><div class="title"><div><h2>一台 Mac mini，适合出租算力吗？</h2><p>按 16 GB 内存、256 GB 存储、唯一日常主机评估。机型示例另注明芯片。</p></div></div>
+<div class="macrow"><article class="dark"><svg class="ico"><use href="#算力"/></svg><h3>先按每月 ¥0 预算</h3><p>先确认机型准入、中国大陆真实收款、同档机器计费小时和任务隔离。四项没查清前，不建议接入日常主机或为出租添置硬盘。</p><a class="btn" href="#math" data-mode="3">试算有效机时 <svg class="ico"><use href="#right"/></svg></a></article>
+<div class="readlist">
+<article><h3>Lithi Connect <small>平台估算</small></h3><p>平台举例，M4 16 GB 每天可供 12 小时，30 天有充足任务，扣示例电费 3.44 美元后剩 49.06 美元。只明确保证美国银行付款。设置建议预留约 30 GB，新任务至少需 20 GiB 可用存储和 25% 可用内存。系统睡眠会停算。</p>
+<a href="https://lithi.ai/connect/docs/earnings">收益与收款 ↗</a>　<a href="https://lithi.ai/connect/docs/reference/runtime">运行条件 ↗</a></article>
+<article><h3>MetalCloud <small>首月可能提不出钱</small></h3><p>16 GB 达最低内存要求，建议 64 GB 或以上。机主分得不含增值税计费额的 85%，满 50 英镑才到起付线。若每月只有 60 个计费小时，每小时客户价约需 0.99 英镑才够起付。</p><a href="https://metalcloud.space/docs/host-setup/">主机配置 ↗</a>　<a href="https://metalcloud.space/host/terms/">机主合同 ↗</a></article>
+<article><h3>国内平台与按需租云</h3><p>算了么排除苹果设备，众算 FAQ 仍写 Mac 版开发中。若自己购买云算力来交付订单，要把试错、存储和闲置开销计入成本。先用本机做表格核验、轻量网页和排版，出现明确瓶颈再评估扩容。</p><a href="https://www.suanleme.cn/docs/app/faq.html">算了么 ↗</a>　<a href="https://www.edgepower.com.cn/faq/">众算 ↗</a>　<a href="https://help.aliyun.com/zh/pai/product-overview/billing-of-eas">云端计费示例 ↗</a></article></div></div>
+</div></section>
+<section class="area white" id="rules"><div class="wrap"><div class="title"><div><h2>自动化能走到哪一步？</h2><p>把可重复的工作交给 AI，把核实、承诺和验收留给负责人。</p></div></div>
+<div class="grid risk">
+<article><div class="eyebrow"><i></i>适合自动化</div><h3>在授权范围内处理</h3><p>整理公开规则差异、用虚构表格测试异常、核对题号和答案、生成格式一致的交付件。通过平台允许的功能自动交付，保留退款和纠错入口。</p><a href="https://open.douyin.com/platform/resource/docs/openapi/video-management/douyin/create/create-video">抖音开放平台发布权限 ↗</a></article>
+<article><div class="eyebrow"><i></i>黄线 · 先核验</div><h3>能开店，也要能收款</h3><p>核身份、类目、保证金、税费、收款币种和最低提现额。首发、独家、商用和源码授权逐条查。头条申报首发还需满足原创及 72 小时跨发限制。</p><a href="https://baike.toutiao.com/detail/242/566/0?enter_from=left_navigation">头条首发要求 ↗</a></article>
+<article><div class="eyebrow"><i></i>红线 · 停止</div><h3>不造假，不滥用数据</h3><p>不冒用身份、刷量、伪造体验或挪用作品。不擅自把客户资料传给外部模型。按要求主动声明 AI 生成内容，不恶意删除标识，不转卖密钥或账号。</p><a href="https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm">生成合成标识办法 ↗</a>　<a href="https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm">个人信息保护法 ↗</a></article>
+</div>
+<div class="subsection"><h2>从第一笔订单到可重复收入</h2>
+<div class="play"><div><h3>先选一个可以验收的结果</h3><p><strong>想尽早接到首单</strong>　选多表核对。先约定空值、前导零、重复匹配如何显示，再报价。若每家都要重新映射字段，就按定制收费。</p>
+<p><strong>想减少逐单工作</strong>　选原创成人活动主持包。投屏题面、主持人答案与计分表分开，检查重题、错号、答案泄露和投屏断网。只把整套算作一件成品。</p><p class="hint">先查免费替代品能否解决全部问题。<a href="https://apps.shopify.com/import-guard">商品导入校验 ↗</a>　<a href="https://ahaslides.com/zh-CN/solutions/team-trivia/">团队问答 ↗</a></p></div>
+<div><h3>用订单验证，达标再扩品</h3><ol><li>两位独立买家愿意为同一结果付款，确认真实入账和退款条件。</li><li>前 10 单记下自助完成、逐单解释、返工、退款和售后分钟数。</li><li>连续两个 30 天窗口，只统计旧品成交，扣费和维护后均有结余，再检查首版成本能否收回。</li></ol><p class="hint">这些是建议的观察点。未有流量先查获客，有咨询无付款查价值和价格，反复返工先改产品。</p></div></div></div>
+<details class="explain"><summary>AI 到底能提高多少产出？</summary><p>建议记录同等质量、通过验收的独立成品数，除以制作、获客、核验、重试、沟通和售后总工时。机器独立等待另记。若一套产品从 8 小时缩到 6 小时，时间减少 25%，每小时产出提高约 33%。多花两小时售后，增益就归零。</p><p><a href="https://pubmed.ncbi.nlm.nih.gov/37440646/">写作实验 ↗</a> 中 453 名专业人员的平均耗时下降 40%。<a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">另一项研究 ↗</a> 中 16 名开发者完成熟悉项目的任务，使用当时的 AI 工具后耗时增加 19%。<a href="https://metr.org/blog/2026-02-24-uplift-update/">后续说明 ↗</a> 也谈到参与选择偏差。不同任务的结果不能直接套用到自己的收益。</p></details>
+<details class="explain"><summary>数据来源与使用说明</summary><p>核查截至 2026 年 12 月 30 日。路径详情内附规则入口或报道，样本详情内附公开页面，部分链接需要登录。来源能支持特定规则或交易信号，选品、难度和行动建议属于研究判断。个别快照可能与现页不同。以操作当日适用条款、后台资格及到账记录为准。</p>
+<p>情景试算均未扣个人税费，不构成收益承诺。本站不提供交易、账号授权或代收服务，不收集表单输入。外部链接由各自站点运营。</p></details>
+</div></section>
+</main><footer><div class="wrap"><span>AI 收入指南　·　个人创作者研究手册</span><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="detail" aria-labelledby="detailtitle"><button id="exit" aria-label="关闭详情"><svg class="ico"><use href="#close"/></svg></button><div id="info"></div></dialog>
+<script>'use strict';
+const lanes=[{"id":"01","name":"小红书付费小工具","group":"工具","region":"国内","level":"中","passive":"高","how":"活动主持人付费使用分组、计分和临时重排工具","gate":"须年满18岁并具备完全民事行为能力，确认付费入口、定价范围和经营钱包。页面不能主动联网。","ai":"AI 可编写规则和测试用例。用缺席、同分和中途退出的情况实测，确认已得分数能保留。","risk":"免费和付费模式选定后不能互换，禁止重传绕过限制。停售后仍须维护已购用户的使用权益。","source":"https://agree.xiaohongshu.com/h5/terms/ZXXY20260630004/-1","label":"小红书小工具服务协议第六章"},{"id":"02","name":"小红书电子资源店铺","group":"数字商品","region":"国内","level":"中","passive":"高","how":"组织者购买可编辑的计分表、主持提示和打印卡","gate":"先核个人店能否进入对应电子资源类目，再查定向准入、保证金、自动发货方式和下载期限。","ai":"AI 可设计表格、公式和打印版。要换用不同软件打开，检查公式、字体、分页和编辑权限。","risk":"不得用实物类目代挂电子文件，也不能打包转售他人题库。详情页写清适用版本和可使用范围。","source":"https://school.xiaohongshu.com/rule/detail/119682","label":"小红书电子资源定向准入"},{"id":"03","name":"小报童买断专栏","group":"数字商品","region":"国内","level":"中","passive":"高","how":"读书会组织者一次购买整本主题活动手册","gate":"完成身份审核，备齐内容权利证明。发布前确认买断专栏的完结状态、服务义务和个人提现条件。","ai":"AI 可按人数和时长给活动分类，列出题目可能的解法。作者须独立验算并排除题意歧义。","risk":"核对退订和停更条款，只承诺能兑现的更新。平台服务费、个人结算费和税款须分别计算。","source":"https://help.xiaobot.net/creator-legal.html","label":"小报童创作者合作协议"},{"id":"04","name":"爱发电数字作品集","group":"数字商品","region":"国内","level":"中","passive":"高","how":"主持人购买成套题目、讲解和计分说明后站内查看","gate":"将作品集关联商品并设置价格。要在站内搜索和发现页展示还需认证，另核数字商品费率和提现。","ai":"AI 可编排目录、对齐题号与答案。逐项检查购买后能否看到全部内容及展示顺序是否正确。","risk":"按月赞助费率不能直接套用到数字商品。须写清个人阅读、集体投屏和商业活动之间的授权区别。","source":"https://guide.afdian.com/creator/sell-album","label":"爱发电商品关联作品集指南"},{"id":"05","name":"原创活动包机构授权","group":"授权","region":"国内","level":"高","passive":"中","how":"活动公司按约定期限和场次购买投屏使用权","gate":"先确认机构能否与个人签约、如何开票付款。合同列明授权期限、场次、修改权和再许可范围。","ai":"AI 可筛查题意歧义并生成演示逻辑。逐题复算，现场测试投屏效果，检查所有素材的权利凭证。","risk":"独家授权或权利转让可能限制再销售。签约前明确保留哪些权利，不能擅自复售已转让的成果。","source":"https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html","label":"国家版权局公布的著作权法"},{"id":"06","name":"B 站系列视频与充电","group":"内容","region":"国内","level":"中","passive":"中","how":"观众为有用的系列讲解和约定的专属内容充电","gate":"分别核对充电计划和创作激励的资格、签约及结算条件。若提供月度专属内容，还需预留更新工时。","ai":"AI 可模拟现象和推演反例。创作者要核对条件和结论，让观众无须额外操作也能看懂全过程。","risk":"互动作品的游玩次数不能直接折算成充电收入。不得植入违规广告、伪造互动或诱导站外收款。","source":"https://www.bilibili.com/read/cv47560195/","label":"哔哩哔哩充电收益说明"},{"id":"07","name":"抖音小游戏广告","group":"工具","region":"国内","level":"高","passive":"中","how":"玩家游玩原创关卡，开发者按有效广告展示分成","gate":"按游戏和推广模式核主体、软件著作权、备案、自审及版号要求。另查广告权限、分成和结算条件。","ai":"AI 可生成关卡、编写代码和枚举解法。开发者要实测难度、设备兼容性及广告出现的位置。","risk":"普通网页不能冒充已获准上线的游戏。不得诱导误触、制造虚假点击或引导未成年人不当消费。","source":"https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/operation1/norms/credential-norms-for-mini-game","label":"抖音小游戏资质规范"},{"id":"08","name":"独立在线订阅工具","group":"工具","region":"国内","level":"高","passive":"低","how":"活动团队按月购买排期、历史存档和跨场次查重服务","gate":"先验证每月重复使用的需求。核经营主体、支付与退款，按服务内容确认境内互联网服务备案或许可。","ai":"AI 可辅助开发和异常测试。运营者要保障数据备份、故障恢复与持续服务，核实每次调用成本。","risk":"自动续费须取得明确授权并提供便捷取消方式。对公众开放生成式 AI 服务还要另核提供者义务。","source":"https://sdca.miit.gov.cn/zwgk/fgbz/art/2026/art_fea940f81f1d423e87101adf147ab979.html","label":"互联网信息服务管理办法"},{"id":"09","name":"今日头条文章广告","group":"内容","region":"国内","level":"低","passive":"中","how":"读者查阅长期有用的文章，作者获得广告分成","gate":"基础权益可从零粉丝申请。新手阶段列有累计发文至少一篇的要求，须核文章收益权限和广告开关。","ai":"AI 可整理资料和查找相互矛盾的说法。作者要核对引文、时间和事实，并按要求声明生成内容。","risk":"AI 创作文章不可声明原创。申报首发还须满足原创要求，且首发后72小时内不得在其他平台发布。","source":"https://baike.toutiao.com/detail/242/243/0?enter_from=left_navigation","label":"头条创作者帮助中心文章原创规则"},{"id":"10","name":"今日头条竖屏小视频","group":"内容","region":"国内","level":"中","passive":"中","how":"观众观看竖屏挑战，平台按获利播放等因素分成","gate":"小视频权益开通说明列信用分100分、加入创作者计划等要求。视频高度须大于宽度，另查对应权益状态。","ai":"AI 可检查解题条件、枚举答案。创作者要验证画面可读性和答案揭晓时机，复核每条视频的跨发权。","risk":"西瓜发布器同步的小视频不享这项收益。单日获利播放过低可能没有分成，其他平台播放量不能合并。","source":"https://baike.toutiao.com/detail/192/571/0?enter_from=left_navigation","label":"头条小视频创作收益说明"},{"id":"11","name":"抖音作品收益与长期搜索","group":"内容","region":"国内","level":"高","passive":"中","how":"旧视频经搜索继续被观看，合格作品可获计划分成","gate":"在创作者中心核对伙伴计划等项目是否开放，再查加入协议、作品要求和结算明细。搜索流量本身不计价。","ai":"AI 可演示图形变化和计算过程。作者须分清模拟与实测，检查条件、答案及生成内容标识。","risk":"不得把合成场景说成亲历或实测。用平台功能主动标识生成内容，避免未获许可的自动发帖和互动。","source":"https://creator.douyin.com/","label":"抖音创作者中心"},{"id":"12","name":"微信公众号流量主","group":"内容","region":"国内","level":"中","passive":"中","how":"读者查阅专题文章，作者通过文中广告获得收入","gate":"公开报道列程序化广告粉丝门槛降至100。须再核账号状态、流量主入口、广告位与当期结算条件。","ai":"AI 可梳理专题目录、核算和校对。作者要核实资料出处、补充真实经验，及时更正过期说明。","risk":"避免让程序代替真人持续生成并发布内容。文章可能有阅读却无广告收入，应以实际广告账单核算。","source":"https://finance.sina.com.cn/roll/2026-03-24/doc-inhsavws1657899.shtml","label":"微信广告门槛调整报道"},{"id":"13","name":"抖音星图商单与投稿","group":"接单","region":"国内","level":"高","passive":"低","how":"品牌按约定的创意交付、播放或转化结果付费","gate":"入驻无粉丝门槛。图文一口价、短视频投稿、视频指派分别需总粉至少1千、1万、10万，且各需有效粉至少500。","ai":"AI 可整理品牌要求、推演演示步骤。创作者要确认脚本、真实功效、验收标准及修改次数。","risk":"不得绕开平台交易。商业推广按规则标识，合同须写明后续广告投放授权期、排他范围和结算口径。","source":"https://www.xingtu.cn/help-center/author/109194","label":"巨量星图新达人入驻手册"},{"id":"14","name":"抖音短视频带货","group":"内容","region":"国内","level":"中","passive":"中","how":"买家通过视频商品入口成交，创作者获得佣金","gate":"自然人个人号须实名并通过资质审核。橱窗可零粉开通，视频带货需至少500有效粉丝，部分账号需保证金。","ai":"AI 可整理商品规格和型号差异。作者须核实试用证据和适用限制，定期复查链接、库存和佣金。","risk":"不得用 AI 伪造商品外观、参数或使用效果，标识也不能免除责任。应按扣除退款后的佣金核算。","source":"https://school.jinritemai.com/doudian/web/article/aHXZ3Jpj3Fxf","label":"抖音电商权限开通指南"},{"id":"15","name":"小红书笔记授权与蒲公英","group":"授权","region":"国内","level":"高","passive":"中","how":"品牌购买笔记投放授权，或另行委托定制内容","gate":"合作码入口列年满18岁、实名、粉丝少于1万等条件。千粉以下分成可能为零，蒲公英须另查资格。","ai":"AI 可把真实试用记录整理成对照图。作者须核对证据、广告用途、授权期限以及撤回条件。","risk":"同意授权不等于品牌已投放或产生分成。不得虚构使用感受、隐瞒商业合作或让程序代管账号互动。","source":"https://ad.xiaohongshu.com/next_help/docs/d67e6cddac79988a24a7e6ea03468715","label":"小红书合作广场细则"},{"id":"16","name":"小红书买手佣金","group":"内容","region":"国内","level":"中","passive":"中","how":"买家通过笔记或直播购物，买手按有效订单收佣","gate":"核对年满18岁、完全民事行为能力、个人专业号认证和账号状态等要求。直播另查权限，选品前核样品费用。","ai":"AI 可提取规格、比较差异。买手要核实商品体验、价格和库存，跟踪退款及实际结算佣金。","risk":"不得用暗号、二维码、群聊或私信把买家引向站外付款。不得捏造试用体验或夸大实际效果。","source":"https://school.xiaohongshu.com/rule/detail/157/119982","label":"小红书买手规则第5及21条"},{"id":"17","name":"闲鱼开放类目服务","group":"接单","region":"国内","level":"中","passive":"低","how":"买方为获准类目内的单次服务按约定结果付款","gate":"仅在平台明确开放的服务场景完成对应认证后经营。先核实际类目、工具许可、服务费、验收及退款方式。","ai":"AI 可协助梳理需求和检查交付清单。卖方须核实工具商用许可，记录每次改动和买方验收结果。","risk":"不得代做境外大模型问答或内容生成，不卖模型密钥、中转和调用额度，不提供去除法定 AI 标识的服务。","source":"https://news.dayoo.com/finance/202612/12/171077_55033103.htm","label":"广州日报报道闲鱼交易限制"},{"id":"18","name":"猪八戒办公自动化交付","group":"接单","region":"国内","level":"中","passive":"低","how":"商户委托制作多表汇总、格式转换或核对工具","gate":"核服务商认证、投标费用、保证金及免缴条件。部分订单的技术服务费按类目为0.6%至20%。","ai":"AI 可根据脱敏样表编写转换和异常检查逻辑。交付前核对总数、空值、重复项和客户使用环境。","risk":"除另有约定，验收付款后成果知识产权转让，不可擅自复售。未经许可不得将客户原件上传外部模型。","source":"https://rule.zbj.com/ruleshow-0?pid=273","label":"猪八戒服务商入驻协议"},{"id":"19","name":"企业客户付费月报","group":"接单","region":"国内","level":"中","passive":"低","how":"商家按月购买平台规则变更对照表和检查清单","gate":"确认客户每月需要据此做决定。限定平台和品类，约定更新日期、资料来源、纠错时限及内部使用范围。","ai":"AI 可比对新旧条文并标出差异。每期都要回到原文核对适用对象、生效时间与具体影响。","risk":"未经许可不搬运付费数据库，不冒充官方解释，不将独家内容转卖。按月收费须持续交付新价值。","source":"https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html","label":"国家版权局公布的著作权法"},{"id":"20","name":"Upwork 海外项目服务","group":"接单","region":"海外","level":"高","passive":"低","how":"海外客户按项目购买表格核验工具或双语说明","gate":"核对实名要求、同名收款、税务及英文合同。每份合同的服务费为0%至15%，提交提案还可能消耗付费点数。","ai":"AI 可起草英文说明、代码和测试。接单者要核对客户的 AI 使用限制，谈妥交付节点和验收办法。","risk":"不得伪造履历、绕平台交易或擅用客户文件。报价需计入未中标的沟通时间、修改和跨境收款成本。","source":"https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee","label":"Upwork 自由职业者服务费说明"},{"id":"21","name":"Gumroad 数字下载","group":"数字商品","region":"海外","level":"高","passive":"暂缓","how":"海外用户购买英文模板、活动包或图表后自助下载","gate":"最低提现额表列有中国，银行直付表未列中国大陆。须先核本人可用的收款方式、身份审核和提现条件。","ai":"AI 可辅助本地化和编写说明。卖家要核对计量单位、纸张、软件版本和英文退款条件。","risk":"买家能付款不代表卖家能提现。核算固定手续费和渠道费，避免出售禁售清单中的站外履约 AI 服务。","source":"https://gumroad.com/help/article/13-getting-paid","label":"Gumroad 创作者收款说明"},{"id":"22","name":"Amazon KDP 电子书","group":"数字商品","region":"海外","level":"高","passive":"中","how":"读者购买原创题册或图解手册，作者按规则收版税","gate":"先核身份、银行、税务和目标市场的出版要求。语言表列繁体中文电子书，未列简体中文。","ai":"AI 可辅助编排章节和查找歧义。作者须独立验算题目，在小屏阅读器检查题面、答案及目录跳转。","risk":"生成的文字、图片或译文须按要求申报，辅助编辑另论。未经授权不编原著配套题解或操纵书评。","source":"https://kdp.amazon.com/en_US/help/topic/G200672390","label":"Amazon KDP 内容指南"},{"id":"23","name":"Adobe Stock 素材授权","group":"授权","region":"海外","level":"高","passive":"暂缓","how":"设计师购买原创素材使用权，作者按合格授权收版税","gate":"先确认大陆新作者能否注册、验证及收款。首次提现须余额至少25美元，且首次销售已满45天。","ai":"AI 可辅助构图和整理检索词。作者须检查图形细节、商用授权、肖像和生成式 AI 投稿标识。","risk":"审核通过尚未产生版税。不能靠大量相似变体刷数量，不上传含未授权品牌、人物或来源不明的素材。","source":"https://helpx.adobe.com/cn/stock/contributor/payments-earnings/payment-taxes/payment-requirements.html","label":"Adobe Stock 提现条件"},{"id":"24","name":"X 原创奖励与订阅","group":"内容","region":"海外","level":"高","passive":"暂缓","how":"平台奖励合格原创帖，粉丝另可付费订阅专属权益","gate":"原创奖励和订阅须分别核地区、付费方案、粉丝及展示要求。两项地区表均未列中国大陆，先确认资格。","ai":"AI 可协助整理研究材料。原创奖励排除自动生成或自动发布的内容，创作者须自行创作并核实事实。","risk":"不得冒用他人身份、虚报所在地或刷展示量。获客与平台直接分成分别评估，自动回复另有审批要求。","source":"https://help.x.com/en/using-x/original-content-rewards","label":"X 原创内容奖励及支持地区"},{"id":"25","name":"微信工具类小程序","group":"工具","region":"国内","level":"高","passive":"中","how":"组织者为跨场次记录和导出功能付费","gate":"个人主体须核大陆居民身份、工具类目、认证及备案。核实虚拟支付开通和各端手续费。","ai":"AI 可协助实现计分和数据导出。开发者要实测到账、重复通知、退款后权限回收。","risk":"后台、认证和维护可能收费。不能把两个系统的费率和到账周期混用。","source":"https://tcb.cloud.tencent.cn/blog/2026/11/06/virtual-payment-person","label":"腾讯云开发 · 个人主体虚拟支付"},{"id":"26","name":"TRAE 轻量版付费技能","group":"工具","region":"国内","level":"高","passive":"中","how":"买家按有效期或合格调用量使用专业技能","gate":"分别核个人商户收款、公开上架和付费审核。需证明专业优势、创新或外部成本。","ai":"AI 可协助整理工作流程和例外情况。先拿同一组输入与免费方案对照，检查结果和调用费。","risk":"某些购买渠道需等 30 天后手动提现。写清有效期，避免承诺无限期服务。","source":"https://docs.coze.cn/cozespace_skill_revenue_settlement","label":"TRAE 轻量版 · 技能结算"},{"id":"27","name":"DCloud 代码插件","group":"工具","region":"国内","level":"高","passive":"中","how":"开发者为可复用组件购买普通授权或源码","gate":"先核实名和财务资料，再核插件类型。收费范围涉及 uniCloud、UTS、原生插件及指定前端组件等。","ai":"AI 可编写示例代码、接口说明和测试用例。用全新项目检查安装、升级和卸载。","risk":"平台服务费 15%，待提账单需满足 100 元门槛，注意 24 个月期限。授权、部署支持与二次开发分开报价。","source":"https://uniapp.dcloud.net.cn/plugin/sell.html","label":"DCloud · 插件销售及结算"},{"id":"28","name":"uTools 桌面插件","group":"工具","region":"国内","level":"高","passive":"中","how":"用户安装插件后付费解锁批量处理功能","gate":"先过插件审核。按申请流程中超过 1,000 次有效下载规划，达标后还要单独申请支付。","ai":"AI 可实现规则转换和本地预览。开发者要复核多系统兼容性、出错回滚及文件权限。","risk":"常规服务费 30%，推广期 15% 需另核，待结至少 100 元。终止收费服务也有提前通知等义务。","source":"https://www.u-tools.cn/docs/faq/payment.html","label":"uTools · 支付能力说明"},{"id":"29","name":"Patreon 附件单卖","group":"数字商品","region":"海外","level":"中","passive":"高","how":"活动主持人购买英文版投屏题册和主持手册","gate":"先验证身份、税表、本人银行账户和附件商品。官网列有美元余额转人民币本地银行的方案，实收需实际核对。","ai":"AI 可辅助英文校对和版式调整。核文化差异、纸张规格、题目正确性及商业活动授权。","risk":"需自行获客。平台费、支付处理、提现与汇兑分开扣，应用内购买与网页购买的成本可能不同。","source":"https://support.patreon.com/hc/en-us/articles/39694936541965-Payouts-guide-for-creators-outside-of-the-US","label":"Patreon · 美国以外创作者收款"},{"id":"30","name":"Apify 托管程序","group":"工具","region":"海外","level":"高","passive":"低","how":"客户按成功处理的合规数据事件付费","gate":"核实身份、收款和月度账单。仅符合条件的付费用户使用量计收益。需持续检查运行开销。","ai":"AI 可编写获授权数据的解析和测试。验证输入异常、失败重试和费用上限，保留维护时间。","risk":"在开发者负担成本的模式中，收入乘 80% 后还须扣用量费。不能擅用受限数据或规避访问限制。","source":"https://docs.apify.com/actors/monetize/pricing-and-costs","label":"Apify · 计价与成本"},{"id":"31","name":"Lithi Connect","group":"算力","region":"海外","level":"高","passive":"暂缓","how":"符合条件的 Mac 完成任务，机主按贡献分成","gate":"核芯片、系统、空闲内存、硬盘和可用时段。只明确承诺美国银行付款，其他地区需先获确认。","ai":"由平台分配计算任务，无需持续创作。机主要确认隔离、实际任务量、待机和失败成本。","risk":"示例假定任务充足，睡眠会中断计算。唯一的日常电脑不宜直接接入未充分验证的第三方工作负载。","source":"https://lithi.ai/connect/docs/earnings","label":"Lithi · 机型估算及收款"},{"id":"32","name":"MetalCloud 机主","group":"算力","region":"海外","level":"高","passive":"暂缓","how":"机主按平台有效计费额获得约定份额","gate":"Apple Silicon 至少 16 GB，建议 64 GB 或以上。核系统版本、合同、地区及本人收款。","ai":"获单和运行由平台安排，机主负责可用性与故障处理。需分别记录开机小时和实际计费小时。","risk":"分账为不含增值税金额的 85%，起付线 50 英镑。未证实 16 GB 档的持续派单和在地到账。","source":"https://metalcloud.space/host/terms/","label":"MetalCloud · 机主条款"}], samples=[{"name":"HTML 批量转 PDF","platform":"面包多","type":"商品","price":"¥30","signal":"快照显示 43 人购买","fact":"检索快照显示这款批量转换工具有 43 人购买。详情页可核对用途，但购买人数未稳定重现，统计周期也未知。","tip":"用长表格、中文字体和分页样例演示输出效果，让买家先看版式是否符合要求。","href":"https://mbd.pub/o/bread/YpmTl5hv"},{"name":"按列分类拆表","platform":"面包多","type":"商品","price":"¥10","signal":"快照显示 17 人购买","fact":"检索快照把 17 人购买标在这款按列拆表的工具下。数字只涉及这一件商品，无法确认有多少人近期购买或申请退款。","tip":"先演示同一列含空值、重名和前导零时各会生成哪些文件，再决定是否扩充功能。","href":"https://mbd.pub/o/bread/mbd-YZiUlpxp"},{"name":"活动报名小程序","platform":"DCloud","type":"商品","price":"¥89 普通版 / ¥99 源码版","signal":"59 人购买，共 61 次","fact":"页面列出 228 人下载，59 人购买，合计 61 次。购买记录没有分列普通授权和源码授权，也无法确认下载与购买是否来自同一批人。","tip":"先写清普通版能部署到哪里、源码版能改什么，再分别核算两类用户需要的支持时间。","href":"https://ext.dcloud.net.cn/plugin?id=10455"},{"name":"文件管理系统","platform":"DCloud","type":"商品","price":"¥9.90 普通版","signal":"6 人购买，共 6 次","fact":"页面列出 24 人下载、6 人购买，共购买 6 次。仅见普通授权报价。假设按标价卖出六份，合计 59.40 元，低于 100 元提现门槛。","tip":"定低价前先算攒够一次提现要卖几份，再检查账单有效期和每单答疑成本。","href":"https://ext.dcloud.net.cn/plugin?id=10732"},{"name":"AI 对话应用","platform":"DCloud","type":"商品","price":"¥680 普通版 / ¥800 源码版","signal":"2 人购买，共 2 次","fact":"页面显示 20 人下载，2 人购买，共购买 2 次。普通授权和源码授权的标价相差 120 元，看不到买家选择的版本或实付金额。","tip":"在授权说明中列明部署、模型调用和升级由谁付费，避免一次授权带来长期垫付。","href":"https://ext.dcloud.net.cn/plugin?id=21167"},{"name":"AI 助手","platform":"DCloud","type":"反例","price":"¥599 普通版 / ¥699 源码版","signal":"1 人下载，0 人购买","fact":"公开记录明确列出 1 人下载，购买人数和次数均为 0。缺少曝光次数和有效在售时长，无法判断定价、功能或流量各自的影响。","tip":"先查同类产品的实际购买记录，再决定是否值得投入时间做完整应用。","href":"https://ext.dcloud.net.cn/plugin?id=28128"},{"name":"多表联查","platform":"一品威客","type":"定制","price":"¥1,000–3,000","signal":"预算公开，已标完成","fact":"买家要求用一个或多个条件跨表查找对应信息。检索到任务完成标记和中标信息，展示金额是预算区间，无法确认承接者实收。","tip":"先让买家用脱敏样表说明重复匹配和查无结果该怎样显示，再确定报价。","href":"https://task.epwk.com/1101562/"},{"name":"Excel 报价表","platform":"Etsy","type":"商品","price":"$8.90","signal":"3 条本品评价","fact":"成品报价表标价 8.90 美元，页面显示 3 条本品评价。评价条数无法换算购买人数，也没有证据证明每位买家都按现价付款。","tip":"先对比免费模板能做哪些事。大陆新店受限，可借此研究用途和交付形式。","href":"https://www.etsy.com/listing/867598699/quotation-generator-for-small-business"},{"name":"定制报价器","platform":"Fiverr","type":"定制","price":"$100–200 / $400–600","signal":"两条评价，两档订单价","fact":"两条评价旁分别显示 100 至 200 美元、7 天和 400 至 600 美元、2 个月。平台记录的时长包含哪些环节未知，不能直接算成工时。","tip":"把表格逻辑、排版、使用教学和修改轮数分开报价，保留客户确认所需时间。","href":"https://www.fiverr.com/thomasbiziouras/develop-an-excel-app-to-help-you-create-proposals-and-quotes-for-your-clients"},{"name":"Shopify 商品表转换","platform":"Fiverr","type":"反例","price":"$50–100","signal":"同价区间有退单记录","fact":"供应商清单转换服务有一条评价旁列出 4 天，另有一笔取消订单旁列出 12 天，两笔价格区间相同。取消原因和退款金额未公开。","tip":"接单前先用少量脱敏商品验证列名、空值和变体，写清退回修改与验收条件。","href":"https://www.fiverr.com/rahameni/convert-any-vendor-file-into-shopify-csv"},{"name":"百题主持包","platform":"Etsy","type":"商品","price":"$1.70","signal":"17 条本品评价","fact":"页面显示 17 条本品评价。有买家反馈题目重复、编号错位，投屏时容易露出答案。个别反馈可定位使用问题，无法估计故障发生比例。","tip":"把投屏题目、主持答案和记分表分开交付，逐题核对编号并完整试播一轮。","href":"https://www.etsy.com/listing/1779138895/pub-trivia-host-your-own-game-night"},{"name":"定制活动问答","platform":"Fiverr","type":"定制","price":"$50–100","signal":"一条评价记录 5 天","fact":"定制问答服务的一条评价旁显示 50 至 100 美元，记录时长 5 天。单笔记录无法证明固定题包能按同样的价格反复售出。","tip":"先区分通用主持流程与每场都要改的内容，把企业专属题和临时改题单独计费。","href":"https://www.fiverr.com/writer_beetree/write-a-trivia-game-for-you"}];
+const $=s=>document.getElementById(s);
+const icon=id=>'<svg class="ico" aria-hidden="true"><use href="#'+id+'"/></svg>';
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const external=(url,s)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(s)+' ↗</a>';
+const safeLinks=()=>document.querySelectorAll('a[href^="https:"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
+function tabs(id,labels,current,choose){
+ const dest=$(id);
+ if(!dest.children.length){
+ labels.forEach((s,i)=>{let t=document.createElement('button');t.textContent=s;t.onclick=()=>choose(i);dest.append(t)});
+ }
+ Array.from(dest.children).forEach((t,i)=>{t.classList.toggle('chosen',i===current);t.setAttribute('aria-pressed',i===current?'true':'false')});
+}
+const lead=[1,2,18,11,9,29,17,24,27,4,20,31];
+const order=lead.concat(lanes.map(x=>+x.id).filter(i=>!lead.includes(i)));
+const goalNames=['全部路径','尽快接单','减少售后','靠内容获客','出租算力'];
+const matchGoal=[()=>true,x=>[17,18,19,20].includes(+x.id),x=>x.passive==='高',x=>['内容','授权'].includes(x.group)||x.id==='13',x=>x.group==='算力'];
+const badge=x=>'<div class="tagline g'+x.group+'"><span class="iconbox">'+icon(x.group)+'</span>'+x.region+' · '+x.group;
+const rate=x=>'<div class="footrow"><span>起步难度 <strong>'+x.level+'</strong></span><span>持续性 <strong class="'+(x.passive==='高'?'good':x.passive==='暂缓'?'warn':'')+'">'+x.passive+'</strong></span></div>';
+let goal=0,expanded=false,caseMode=0,showCases=false,mode=0;
+function resetFilters(){goal=0;expanded=false;['query','region','category'].forEach(id=>$(id).value='');showLanes()}
+function showLanes(){
+ tabs('goals',goalNames,goal,i=>{goal=i;expanded=false;showLanes()});
+ let keyword=$('query').value.toLowerCase().trim();
+ let region=$('region').value,group=$('category').value;
+ const rows=order.map(i=>lanes[i-1]).filter(x=>matchGoal[goal](x)&&(!region||x.region===region)&&(!group||x.group===group)&&(!keyword||(keyword==='x'?x.id==='24':keyword==='mac'?x.group==='算力':keyword==='twitter'||keyword==='推特'?x.id==='24':keyword==='咸鱼'?x.id==='17':keyword==='excel'?['18','20'].includes(x.id):[x.name,x.group,x.region,x.gate,x.how,x.ai,x.risk].join(' ').toLowerCase().includes(keyword))));
+ const visible=expanded?rows:rows.slice(0,6);
+ $('board').innerHTML=visible.map(x=>'<button class="card" data-id="'+x.id+'" aria-label="查看'+esc(x.name)+'的条件和风险">'+badge(x)+'<b aria-hidden="true">↗</b></div><h3>'+esc(x.name)+'</h3><p>'+esc(x.how)+'</p>'+rate(x)+'</button>').join('')||'<div class="empty"><p>没有符合当前组合的路径。</p><button id="clear">清空筛选</button></div>';
+ if($('clear'))$('clear').onclick=resetFilters;
+ $('next').hidden=rows.length<=6;
+ $('next').innerHTML=(expanded?'收起路径 ↑':'查看全部 '+rows.length+' 条路径 '+icon('down'));
+ $('status').textContent=rows.length?'已显示 '+visible.length+' / '+rows.length+' 条':'';
+}
+$('query').oninput=$('region').onchange=$('category').onchange=()=>{expanded=false;showLanes()};
+$('next').onclick=()=>{expanded=!expanded;showLanes();if(!expanded)$('paths').scrollIntoView();else if($('board').children[6])$('board').children[6].focus({preventScroll:true})};
+function openInfo(content){
+ $('info').innerHTML=content;
+ $('detail').showModal();$('detail').scrollTop=0;
+}
+const caption=(s,body)=>'<h3>'+s+'</h3><p>'+esc(body)+'</p>';
+const refs=[['01','https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/container-runtime','小工具运行限制'],['09','https://baike.toutiao.com/detail/192/193/0?enter_from=left_navigation','文章创作收益'],['09','https://baike.toutiao.com/detail/242/566/0?enter_from=left_navigation','首发规则'],['11','https://open.douyin.com/platform/resource/docs/openapi/video-management/douyin/create/create-video','开放平台发布权限'],['17','https://terms.alicdn.com/legal-agreement/terms/suit_bu1_other/suit_bu1_other201708081618_51146.html','闲鱼用户协议'],['20','https://support.upwork.com/hc/en-us/articles/211063888-How-to-withdraw-earnings-with-Direct-to-Local-Bank','提至本地银行'],['25','https://docs.cloudbase.net/integration/wechat-virtual-pay','支付与结算'],['26','https://docs.coze.cn/cozespace_skill_store_onboarding_guide','上架条件'],['27','https://uniapp.dcloud.net.cn/plugin/publish.html','可收费插件类型'],['29','https://support.patreon.com/hc/en-us/articles/16303719836813-Selling-one-time-purchases-on-Patreon','单次付费说明'],['30','https://docs.apify.com/actors/monetize/monthly-payouts','月度打款'],['31','https://lithi.ai/connect/docs/reference/runtime','运行条件'],['32','https://metalcloud.space/docs/host-setup/','配置说明']];
+$('board').onclick=e=>{
+ const id=e.target.closest('[data-id]')?.dataset.id;if(!id)return;
+ const x=lanes[+id-1], target=x.group==='算力'?'mac':'math';
+ const m=x.group==='接单'||id==='05'||id==='15'?1:[9,10,11,12,7].includes(+id)?5:x.group==='内容'?4:['08','26','30'].includes(id)?2:0;
+ const also=refs.filter(r=>r[0]===id).map(r=>'　'+external(r[1],r[2])).join('');
+ openInfo(badge(x)+'</div><h2 id="detailtitle">'+esc(x.name)+'</h2><p>'+esc(x.how)+'</p>'+rate(x)+caption('开始前先查',x.gate)+caption('AI 能做什么，谁来验收',x.ai)+caption('风险与限制',x.risk)+'<div class="source">'+external(x.source,x.label)+also+'</div><div class="buttons"><a class="btn primary" href="#'+target+'" '+(target==='math'?'data-mode="'+m+'"':'')+'>'+(target==='mac'?'查看算力条件':['试算单品回本','试算接单时薪','比较订阅与买断','','试算 AI 产出率','试算内容分成'][m])+icon('right')+'</a></div>');
+};
+$('exit').onclick=()=>$('detail').close();
+$('detail').addEventListener('click',e=>{if(e.target===$('detail'))$('detail').close()});
+const examplesOrder=[2,6,10,5,8,1,0,3,4,7,9,11];
+function showMarket(){
+ tabs('casefilter',['全部样本','商品','定制','反例'],caseMode,i=>{caseMode=i;showCases=false;showMarket()});
+ const kinds=['','商品','定制','反例'],ids=examplesOrder.filter(i=>!caseMode||samples[i].type===kinds[caseMode]);
+ $('market').innerHTML='<div class="row rowhead"><span>交付物</span><span>平台</span><span>标价或预算</span><span>公开记录</span></div>'+ids.slice(0,showCases?ids.length:5).map(i=>{
+ let s=samples[i];return '<button class="row" data-index="'+i+'"><strong>'+esc(s.name)+'</strong><small>'+s.platform+'</small><span>'+esc(s.price)+'</span><span class="'+(s.type==='反例'?'warn':'good')+'">'+esc(s.signal)+'</span>'+icon('right')+'</button>'}).join('');
+ $('allcases').hidden=ids.length<=5;$('allcases').textContent=showCases?'收起样本 ↑':'查看全部 '+ids.length+' 个样本 ↓';
+}
+$('allcases').onclick=()=>{showCases=!showCases;showMarket();if(!showCases)$('cases').scrollIntoView()};
+$('market').onclick=e=>{
+ const i=e.target.closest('[data-index]')?.dataset.index;if(i===undefined)return;
+ const s=samples[i];
+ openInfo('<div class="tagline">'+s.platform+' · '+s.type+'</div><h2 id="detailtitle">'+esc(s.name)+'</h2><p><strong>'+esc(s.price)+'</strong>　'+esc(s.signal)+'</p>'+caption('公开信息能说明什么',s.fact)+caption('可以借鉴的做法',s.tip)+'<div class="source">'+external(s.href,'查看样本原页')+(s.platform==='Etsy'?'　'+external('https://help.etsy.com/hc/en-us/articles/115015710408-Countries-Eligible-for-Etsy-Payments','可开店地区'):'')+'</div>');
+};
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');if(!a)return;
+ if($('detail').open)$('detail').close();
+ if(a.dataset.mode!==undefined){mode=+a.dataset.mode;showModel()}
+ if(a.hash===location.hash){e.preventDefault();$(a.hash.slice(1)).scrollIntoView()}
+});
+
+const models=[
+ ['停更 90 天',[['商品单价',29.9,'元'],['首月有效访客',800,'人'],['付款转化率',2,'%'],['次月流量留存',60,'%'],['退款率',5,'%'],['综合费率',20,'%'],['每单额外成本',0.4,'元'],['每单售后',3,'分钟'],['首版与获客',14,'小时'],['每月维护',1,'小时'],['时间估值',50,'元/时'],['每月固定支出',0,'元']],'假设停止上新，后两个月各保留上月一定比例的商品页访客。示例费率由你设定，未对应特定平台。','90 天付款期望 = 首月访客 × 付款率 ×（1 + 留存率 + 留存率²）。退款部分假定不收佣，每次付款都产生额外成本和售后时间。现金结余扣掉全部时间价值即为经济结余。成本收益率 = 经济结余 ÷（直接成本 + 固定支出 + 全部工时价值），退款和平台费已在收入端扣除。回本单数向上取整，不把期望订单当作实收。'],
+ ['接单时薪',[['每单报价',199,'元'],['平台费率',10,'%'],['成功订单',2,'单'],['每单直接成本',8,'元'],['全部获客时间',4,'小时'],['每单制作核验',2,'小时'],['每单返工轮数',1,'轮'],['每轮耗时',45,'分钟'],['目标时薪',50,'元/时']],'把未中标沟通、后续支持和实际返工计入总时间。报价示例不代表平台成交价。','税前实际时薪 =〔成功订单 ×（每单报价 ×（1 − 费率）− 直接成本）〕÷ 全部投入工时。保本报价按目标时薪倒推，假设成功订单已足额付款。'],
+ ['订阅与买断',[['买断价',59,'元'],['月订阅价',12,'元'],['初始买家',20,'人'],['每月续费率',80,'%'],['综合费率',15,'%'],['每人每月成本',1,'元'],['订阅每月维护',1,'小时'],['买断每月维护',0.5,'小时'],['时间估值',50,'元/时']],'只比较同一批买家 12 个月内的后续贡献。只有每月都有新价值时，续费假设才值得用。','买断按一次收款，扣 12 个月维护时间。订阅按上月人数 × 续费率，逐月扣服务成本及维护时间。假设买断版离线运行，无按人变量成本。未计两者共同的开发费与获客费，不包括第 13 月以后的责任。'],
+ ['算力出租',[['每天可供时间',8,'小时',24],['当月天数',30,'天',31],['有效计费占比',25,'%'],['不含税时价',0.5,'£/时'],['机主分成',85,'%'],['起付线',50,'£'],['负载功率',65,'W'],['等待功率',4,'W'],['本地电价',0.6,'元/度'],['英镑折算',9,'元/£'],['折旧预留',30,'元/月'],['维护时间',1,'小时'],['时间估值',50,'元/时']],'按 MetalCloud 分账方式举例。时价、占用率、功率和汇率均为试算输入，未获真实报价或派单数据。','有效机时 = 每天可供时间 × 天数 × 有效计费占比。应计分成 = 机时 × 不含税时价 × 机主比例。电量按负载和等待分别计。按相同月收入连续累计估算达到起付线的月数，实际到账还受结算日、地区和审核影响。'],
+ ['AI 产出率',[['原流程合格件数',1,'件'],['原流程总耗时',8,'小时'],['AI 合格件数',1,'件'],['AI 辅助制作',1,'小时'],['核验与修正',3,'小时'],['沟通与售后',2,'小时'],['无人值守等待',0,'小时']],'按相同质量和交付范围比较。未通过验收的草稿不计件，返工和获客时间要计入。','每小时产出 = 验收合格的独立成品数 ÷ 人的投入工时。相对变化 = 新产出率 ÷ 原产出率 − 1。无人值守的纯等待不计人工，但可能影响交付期限。产出增加不能直接推出销量增加。']
+,['内容分成',[['上期有效量',20000,'次'],['上期实际分成',0,'元'],['旧作本期有效量',12000,'次'],['新作本期有效量',8000,'次'],['本期制作维护',4,'小时'],['本期直接支出',0,'元'],['时间估值',50,'元/时']],'只填同一平台、同一权益的可结算播放、阅读或展示。输入上期真实分成前，默认按零收入估计。','每千次实收 = 上期实际分成 ÷ 同期可结算量 × 1,000。本期分成按同样的比例折算，旧作和新作分别列出。实际单价会受内容、受众、季节、结算规则变动影响。无权益或没有可靠账单时，不要直接采用网上单价。']
+];
+const defaults=()=>models.map(m=>m[1].map(f=>f[1]));
+const values=defaults();
+function showModel(){
+ tabs('modes',models.map(m=>m[0]),mode,i=>{mode=i;showModel()});
+ const [,fields,desc,notes]=models[mode];
+ $('inputs').innerHTML=fields.map(([s,n,unit,max],i)=>'<label>'+s+'<span class="inbox"><input type="number" aria-label="'+s+'" min="0" max="'+(max??(unit==='%'?100:1e8))+'" step="'+(['人','件','天','单','轮'].includes(unit)?1:'any')+'" inputmode="decimal" value="'+values[mode][i]+'" required><small>'+unit+'</small></span></label>').join('')+'<p class="formdesc">'+desc+'</p>';
+ $('notes').innerHTML='<p>'+notes+'</p><p>金额均为税前估算。示例没有计入未填写的投放、汇损、坏账等额外开支。按实际订单和平台账单替换后再决策。</p>';
+ calc();
+}
+$('inputs').oninput=calc;
+$('reset').onclick=()=>{values[mode]=defaults()[mode];showModel()};
+const fmt=(n,d=2)=>Number(n).toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const cash=n=>(n<-.000001?'−':'')+'¥'+fmt(Math.abs(n));
+const ceil=(n,s)=>fmt(Math.ceil(n-1e-9),0)+s;
+function present(label,total,rows,hint,negative=false){
+ $('result').innerHTML='<h3>'+label+'</h3><div class="total'+(negative?' neg':'')+'">'+total+'</div>'+rows.map(([s,n])=>'<div class="outputs"><span>'+s+'</span><b>'+n+'</b></div>').join('')+'<p>'+hint+'</p>';
+}
+function calc(){
+ const fields=Array.from($('inputs').querySelectorAll('input')),err=fields.find(f=>!f.validity.valid);
+ $('result').classList.toggle('invalid',!!err);
+ if(err){$('result').innerHTML='<h3>请检查「'+err.getAttribute('aria-label')+'」</h3><p>填写 0 至 '+err.max+' 之间的'+(err.step==='1'?'整数':'数字')+'后继续试算。</p>';return}
+ const v=values[mode]=fields.map(f=>f.valueAsNumber);
+ if(mode===0){
+ const [price,people,cr,keep,refund,fees,variable,mins,build,maintain,wage,fixed]=v;
+ const d=keep/100,r=cr/100*(1+d+d*d),orders=people*r,per=price*(1-refund/100)*(1-fees/100)-variable;
+ const pay=per-mins*wage/60,expenses=(build+3*maintain)*wage+3*fixed;
+ const net=orders*per-3*fixed,profit=orders*pay-expenses;
+ present('90 天扣除工时后的结余',cash(profit),[['预计付款单数',fmt(orders)+' 单'],['税前现金结余',cash(net)],['含工时成本收益率',orders*(variable+mins*wage/60)+expenses>0?fmt(profit/(orders*(variable+mins*wage/60)+expenses)*100,1)+'%':'无投入基数'],['含售后每单贡献',cash(pay)],['90 天回本需',pay>0?ceil(expenses/pay,' 单'):'检查单笔成本'],['回本所需首月访客',pay>0&&r>0?ceil(expenses/pay/r,' 人'):'当前无法估算']],pay>0?'收回首版成本后，要每月再留 ¥1,000，按相同单位成本至少需要 '+ceil((1000+maintain*wage+fixed)/pay,' 笔付款。'):'每笔订单扣完售后时间已无正贡献，先改价或减成本。',profit<0);
+ }else if(mode===1){
+ const [price,fee,n,cost,prospect,work,rounds,mins,wage]=v;
+ const h=prospect+n*(work+rounds*mins/60),balance=n*(price*(1-fee/100)-cost),profit=balance-h*wage;
+ present('含未中标沟通的实际时薪',h?cash(balance/h):'需填工时',[['总投入时间',fmt(h)+' 小时'],['税前现金结余',cash(balance)],['扣目标时薪后',cash(profit)],['达到目标的最低单价',n&&fee<100?cash(Math.ceil((cost+wage*h/n)/(1-fee/100)*100-1e-8)/100):'无法估算']],'每单多改一轮将再花 '+fmt(n*mins/60)+' 小时。把验收条件和修改轮数写进报价。',profit<0);
+ }else if(mode===2){
+ const [once,sub,n,renew,fee,cost,hm,ho,w]=v;
+ let a=0,b=0,k=n,first=0;
+ for(let j=1;j<=12;j++){
+ a+=k*(sub*(1-fee/100)-cost)-hm*w;
+ b+=(j===1?n*once*(1-fee/100):0)-ho*w;
+ if(!first&&a>b+1e-8)first=j;
+ if(j<12)k*=renew/100;
+ }
+ present('12 个月差额（订阅减买断）',cash(a-b),[['订阅累计贡献',cash(a)],['买断累计贡献',cash(b)],['第 12 月预计订阅人数',fmt(k)+' 人'],['订阅首次领先',first?'第 '+first+' 个月':'年内未领先']],'降低月续费率或增加支持时间，再观察差额。首次领先不保证一直领先。',a<b);
+ }else if(mode===3){
+ const [hours,days,rate,price,share,limit,full,idle,kwh,fx,dep,h,wage]=v;
+ const all=hours*days,t=all*rate/100,sum=t*price*share/100,power=(t*full+(all-t)*idle)*kwh/1000;
+ const net=sum*fx-power-dep-h*wage;
+ present('每月应计结余，含时间和折旧',cash(net),[['有效计费时间',fmt(t)+' 小时'],['应计机主分成','£'+fmt(sum)],['预估电费',cash(power)],['累计到起付线',!limit?'未设门槛':sum?ceil(limit/sum,' 个月'):'无计费收入'],['首月达标所需时价',t*share?'£'+fmt(Math.ceil(limit/(t*share/100)*100-1e-8)/100):'无法估算']],'未达提现条件时，当月现金到账可能为零。请先核收款地区、实际供需和数据隔离。',net<0);
+ }else if(mode===5){
+ const [base,prev,old,recent,h,cost,wage]=v;
+ const rate=base?prev/base:0,expenses=cost+h*wage,after=(recent+old)*rate-expenses;
+ present('本期分成扣支出和工时后',base?cash(after):'需有效结算基数',[['每千次历史实收',base?cash(rate*1000):'无法估算'],['旧作预计分成',base?cash(rate*old):'待核'],['新作预计分成',base?cash(rate*recent):'待核'],['本期回本所需有效量',rate>0?ceil(expenses/rate,' 次'):'缺少正分成']],rate>0?'如果不再上新，先只看旧作带来的分成，再单独扣旧作的维护时间。':'仅有播放量无法推断平台会给多少钱。示例数量为假设，须用同一期真实账单替换。',after<0);
+ }else{
+ const [n,h,k,a,b,c,z]=v;
+ const input=a+b+c,old=h?n/h:0,fresh=input?k/input:0,change=input&&old?(fresh/old-1)*100:null;
+ present('同等质量下，每小时产出变化',change===null?'需有效基线与工时':(change>0?'+':'')+fmt(change,1)+'%',[['原流程每小时',h?fmt(old,3)+' 件':'缺少工时'],['AI 流程每小时',input?fmt(fresh,3)+' 件':'缺少工时'],['本次人工投入',fmt(input)+' 小时'],['另计机器等待',fmt(z)+' 小时']],old&&input?'若要保持原产出率，目前还能增加 '+fmt(Math.max(0,k/old-input))+' 小时人工。已低于基线时应先找返工原因。':'原流程需有正工时和合格产出，AI 流程需填写人工投入。',change<0);
+ }
+}
+safeLinks();showLanes();showMarket();showModel();
+const nav=Array.from(document.querySelectorAll('nav a'));
+let busy=false;
+function activeNav(){const pin=document.querySelector('header').offsetHeight+30;let active=nav.filter(a=>$(a.hash.slice(1)).getBoundingClientRect().top<=pin).pop();nav.forEach(a=>{a.classList.toggle('active',a===active);if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});busy=false}
+addEventListener('scroll',()=>{if(!busy){busy=true;requestAnimationFrame(activeNav)}},{passive:true});
+addEventListener('resize',activeNav);activeNav();
+</script>
+</body></html>
