@@ -220,6 +220,36 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
  .breadTable tr+tr{border-top:1px solid var(--edge)}
 }
 @media print{.reviewDesk,.markBar,.bookend{display:none}.reviewItem{display:block}}
+#xiaohongshu,#revision,#xhCheck,#xhCases{scroll-margin-top:10px}
+.xhLead{padding:0 0 4px 16px;border-left:4px solid var(--green)}
+.xhLead strong{font-size:18px}
+.xhLead p,.xhPlan p{margin-top:6px;font-size:15px}
+.xhGrid,.xhPlan,#xhList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.xhGrid article,.xhPlan,.xhCheck{padding:20px 24px;border-radius:14px;border:1px solid var(--edge);background:white}
+.xhGrid .xhRed{background:#fff0ec;border-color:#f0c4b8;border-top:4px solid #b32a1b}
+.xhGrid .xhYellow{background:#fff7df;border-color:#efd390;border-top:4px solid #cf8500}
+#books .xhRed h4,.xhRed b,.xhRed li::marker{color:#982619}
+#books .xhYellow h4,.xhYellow b,.xhYellow li::marker{color:#824500}
+.xhGrid ul{font-size:15px;margin:10px 0 15px;padding-left:1.22em}
+.xhGrid li+li{margin-top:6px}
+#books h4.xhHead{margin:25px 0 12px;font-size:19px}
+.xhPlan{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0 0 22px}
+.xhPlan h4,.xhCheck summary{color:var(--green)}
+.xhCheck{margin-top:20px;font-size:15px}
+.xhCheck .title{margin:0 0 10px;flex-wrap:wrap;gap:10px}
+.xhCheck [role=group]{display:flex;flex-wrap:wrap;gap:6px}
+.xhCheck button{padding:6px 12px;border-radius:8px;font-size:14px;background:#eaf3ec}
+.xhCheck button[aria-pressed=true]{background:var(--dark);color:white}
+.xhCheck label{display:flex;gap:10px;align-items:baseline;cursor:pointer}
+.xhCheck input{width:16px;height:16px;flex:none;accent-color:var(--green);margin:0;position:relative;top:2px}
+.xhCheck input:focus-visible{outline:3px solid #db9512;outline-offset:2px}
+#xhList{gap:11px 25px;margin:15px 0}
+#xhStatus,#xhQuestion{padding:11px 15px;border-radius:8px}
+#xhStatus{background:#fff5d9;color:#764000;font-weight:600}
+.xhCheck summary{font-weight:650;margin-top:14px}
+#xhQuestion{background:#eff6f0;user-select:all;margin-top:8px}
+#books .xhFlag,.shelfentry .riskProm b{color:#922c1a;background:#ffded4}
+@media(max-width:800px){.xhGrid,.xhPlan,#xhList{grid-template-columns:1fr;gap:13px}.xhGrid article,.xhPlan,.xhCheck{padding:16px}.xhCheck label{min-height:32px}.xhGrid{margin:16px 0}.xhPlan>div+div{border-top:1px solid var(--edge);padding-top:12px}}
 </style></head>
 <body id="top">
 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="display:none">
@@ -245,7 +275,7 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
 <div class="intro"><div class="eyebrow"><i></i>Mac mini M4　·　个人创作者指南</div>
 <h1>关掉电脑后，<br><em>还能有收入<span>吗？</span><svg aria-hidden="true" viewBox="0 0 168 14" preserveAspectRatio="none"><path d="M4 11Q73 -1 163 6" fill="none" stroke="#ffc445" stroke-width="6" stroke-linecap="round"/></svg></em></h1>
 <p>AI 可以帮你做好第一份产品，平台能在你离线时交付。看 3 个具体项目、435 款商品样本，算一算停更后还需要多少买家。</p>
-<div class="buttons"><a class="btn primary" href="#projects">看入选项目 <svg class="ico"><use href="#down"/></svg></a><a class="btn" href="#income"><svg class="ico"><use href="#calc"/></svg>试算我的收益</a></div><div class="shelfentry"><a class="bookprom" href="#books"><b>专题</b>AI 电子书怎么卖 ↘</a><a class="bookprom storyprom" href="#fiction"><b>专题</b>AI 小说卖给谁 ↘</a><a class="bookprom" href="#bookmap"><b>筛选</b>电子书渠道 ↘</a></div></div>
+<div class="buttons"><a class="btn primary" href="#projects">看入选项目 <svg class="ico"><use href="#down"/></svg></a><a class="btn" href="#income"><svg class="ico"><use href="#calc"/></svg>试算我的收益</a></div><div class="shelfentry"><a class="bookprom" href="#books"><b>专题</b>AI 电子书怎么卖 ↘</a><a class="bookprom storyprom" href="#fiction"><b>专题</b>AI 小说卖给谁 ↘</a><a class="bookprom" href="#bookmap"><b>筛选</b>电子书渠道 ↘</a><a class="bookprom riskProm" href="#xiaohongshu"><b>红黄线</b>小红书卖书 ↘</a></div></div>
 <div class="art"><svg class="machine" viewBox="0 0 544 372" fill="none" role="img" aria-label="桌面小电脑把一份原创作品交付给不同买家，旁边摆着金币">
 <defs>
 <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.05" fill="#76978b" opacity=".41"/></pattern>
@@ -319,7 +349,7 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
 <details class="explain"><summary>如何选择付款和交付平台？</summary>
 <div class="tri"><article><h3>国内先核砖块儿</h3><p>平台说明称个人可零入驻费、零保证金起步，支持按组区分免费和付费下载。默认支付宝，微信收款另申。商品服务费默认 2%，新支付宝直连订单另收 0.54%。支付宝收入默认冻结 3 天，之后主动提现。另审的微信子商户通常 T+1 到卡。自动发货后仍要处理退款。</p><p><a href="https://zhuankuai.com/llms.txt">平台说明 ↗</a>　<a href="https://zhuankuai.com/help?tab=getting-started#money">结算与退款 ↗</a>　<a href="https://zhuankuai.com/help?tab=creator-hub&amp;guide=files">文件交付 ↗</a>　<a href="https://zhuankuai.com/market">市场 ↗</a></p></article>
 <article><h3>备用文件渠道</h3><p>小星火支持购买后下载，指南列默认 5.2%，支付宝 1 元起提，实际看后台。面包多普通附件建议电脑下载，个别商品已转至砖块儿。只保留一处真实收款入口，避免旧页付款却无法取件。</p><p><a href="https://xiaostarfire.com/help/CREATOR_GUIDE/">小星火 ↗</a>　<a href="https://mbd.pub/o/bread/mbd-ZJyYlpY%3D">面包多 ↗</a>　<a href="https://mbd.pub/o/bread/YZaYl5lyZw%3D%3D">迁移案例 ↗</a></p></article>
-<article><h3>小红书只走获准入口</h3><p>电子资源店铺先核定向准入、保证金、类目和自动发货。工具容器禁普通网页文件下载，适合站内使用。没有商品权限就只验证读者需求，不用暗号、私信或二维码导向站外付款。</p><p><a href="https://school.xiaohongshu.com/rule/detail/119682">准入 ↗</a>　<a href="https://school.xiaohongshu.com/rule/detail/26/119683">商品规范 ↗</a>　<a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/unavailable-capabilities">容器限制 ↗</a></p></article></div>
+<article><h3><a href="#xiaohongshu">小红书开店与红黄线 ↓</a></h3><p>电子资源店铺先核定向准入、保证金、类目和自动发货。工具容器禁普通网页文件下载，适合站内使用。没有商品权限就只验证读者需求，不用暗号、私信或二维码导向站外付款。</p><p><a href="https://school.xiaohongshu.com/rule/detail/119682">准入 ↗</a>　<a href="https://school.xiaohongshu.com/rule/detail/26/119683">商品规范 ↗</a>　<a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/unavailable-capabilities">容器限制 ↗</a></p></article></div>
 <p>如果内容实质上是面向公众的图书或其他网络出版物，先查 <a href="#publishing">出版条件</a>，文件下载功能不能替代出版审查。正式上架前逐项核对个人认证、收款、提现、文件后缀及大小、授权范围和退款责任。用平台预览验证免费档与完整版的边界。仅当真实付款、买家自助取件和本人入账都发生过，才能说交易流程已验证。</p></details>
 </div></section>
 <section class="area" id="income"><div class="wrap">
@@ -365,7 +395,7 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
 
 <section class="area" id="books"><div class="wrap">
 <div class="title"><div><h2>AI 电子书，哪家更容易上架？</h2><p>按稿件、读者和收款条件挑入口。比较 31 组出版、销售和推广渠道，核对至 2026 年 12 月 30 日。</p></div><a class="jump" href="#fiction">小说销售专题 ↓</a></div>
-<div class="booklinks bookindex"><a href="#bookmap">勾选渠道</a><a href="#mianbaoduo">面包多实查</a><a href="#manuscript">投稿防骗</a><a href="#bookplan">第一本做什么</a><a href="#publishing">出版合规</a><a href="#rights">著作权登记</a><a href="#evidence">费用与防抢登</a><a href="#licenses">能卖几家</a><a href="#bookmoney">比较报价</a></div>
+<div class="booklinks bookindex"><a href="#bookmap">勾选渠道</a><a href="#xiaohongshu">小红书红黄线</a><a href="#revision">技术书怎么改</a><a href="#mianbaoduo">面包多实查</a><a href="#manuscript">投稿防骗</a><a href="#bookplan">第一本做什么</a><a href="#publishing">出版合规</a><a href="#rights">著作权登记</a><a href="#evidence">费用与防抢登</a><a href="#licenses">能卖几家</a><a href="#bookmoney">比较报价</a></div>
 <div class="booksel">
 <div class="bchoices"><label>手上有什么稿子<select id="msType"><option>AI 生成主要内容，已逐项审核</option><option>人写为主，AI 仅辅助构思或校对</option><option>纯 AI 初稿，尚未人工核验</option></select></label>
 <label>谁会买这本书<select id="msMarket"><option>中国大陆 · 简体读者</option><option>境外 · 简体读者</option><option>境外 · 英文或繁体读者</option></select></label>
@@ -376,7 +406,7 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
 <div class="tri"><article><h4>Apple Books 有中文实例</h4><p>日本区的《买入按钮最后才按》使用简体中文，书页明确披露正文和译文用过生成式 AI。可核对其简介中怎样交代 AI 与人的分工。这里只核上架和声明，不评价书中金融内容。</p><p><a href="https://books.apple.com/jp/book/%E4%B9%B0%E5%85%A5%E6%8C%89%E9%92%AE%E6%9C%80%E5%90%8E%E6%89%8D%E6%8C%89/id6834805976">中文书页 ↗</a>　<a href="https://help.apple.com/itc/applebooksstoreformatting/en.lproj/static.html">现行标识要求 ↗</a></p></article>
 <article><h4>Leanpub 有简体定价实例</h4><p>《AI 时代的赚钱五道关》列最低 $4.99、建议 $9.99，读者可选价。两者按公开规则每份约得 $3.49 和 $7.99，仍未扣提现及税费。该书仅证明简体定价方式，题目含 AI 不代表正文是 AI 写的。</p><p><a href="https://leanpub.com/ai-five-gates">简中商品页 ↗</a>　<a href="https://leanpub.com/terms">版税条款 ↗</a></p></article>
 <article><h4>上架、售出和到账分开看</h4><p>书城能看到标题与作者的生成方式说明。外部读者看不到真实作者居住地、审核历史、销量、退款和银行账单。不能用一个书页估计大陆个人的通过率。</p><p><a href="#storysample">查看已披露 AI 生成的小说与浏览样本 ↓</a></p></article></div></details>
-<div id="bookmap" class="bookminor"><div class="title"><div><h3>筛选电子书渠道</h3><p>点开一行看入口、限制与原始规则。首次显示八组。勾选可保存进度。<a href="#mianbaoduo">面包多申请与销量 ↓</a>　<a href="#novelmap">单看小说的 19 条路线 ↓</a></p></div><span id="booknum" aria-live="polite"></span></div>
+<div id="bookmap" class="bookminor"><div class="title"><div><h3>筛选电子书渠道</h3><p>点开一行看入口、限制与原始规则。首次显示八组。勾选可保存进度。<a href="#xiaohongshu">小红书卖书与课件 ↓</a>　<a href="#mianbaoduo">面包多申请与销量 ↓</a>　<a href="#novelmap">单看小说的 19 条路线 ↓</a></p></div><span id="booknum" aria-live="polite"></span></div>
 <div id="booktabs" class="tabs" role="group" aria-label="按图书渠道筛选"></div>
 <div id="bookrows"><details class="bookrow" data-yes="cn self auto file" data-maybe="wide ai" data-type="6" data-rank="first"><summary><b>面包多</b><span>自制电子书 · 先申请</span><small>可托管 ZIP。先用样页问 AI 主导稿与授权范围</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>官方欢迎原创自制电子书和软件代码，单品可放压缩包及附件。新用户可能需要申请创作者，整本由 AI 主导的稿件是否符合原创条件仍待确认。</p><p>标准协议第 5.1 条写明原创版权归用户，平台可展示推广。未见通用独家条款。先书面核对同版多售、审阅材料留存与结算。</p></div><div class="booklinks"><a href="#mianbaoduo">申请与销量样本 ↓</a><a href="#manuscript">防骗与作品保护 ↓</a><a href="https://mbd.pub/help/#/good&amp;bad">官方可售范围 ↗</a><a href="https://mbd.pub/user/terms">服务条款 ↗</a></div></div></details>
 <details class="bookrow" data-yes="self wide ai" data-maybe="" data-type="4" data-rank="first"><summary><b>Apple Books</b><span>简中 · 有 AI 标注规则</span><small>适合面向海外的简中 EPUB，先核付费账户</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>用真实身份申请 Individual，完成付费协议、税务及银行资料。简中语言代码用 zh-Hans。通过网页上传经校验的 EPUB、封面、试读和简介，设置定价与销售地区，等审核。可在 Mac 上预览换行、表格和目录。</p><p>实质内容由 AI 生成，须添加 AI Generated by 角色并在简介中明示。人写书、AI 辅助编辑等依 1.13 条判断。官方称电子书各价位 70%，不要求独家。售书地区未列中国大陆，能选简中不保证大陆个人可签约收款。先确认账户、银行与读者地区。</p></div><div class="booklinks"><a href="https://help.apple.com/itc/applebooksstoreformatting/en.lproj/static.html">AI规范 ↗</a><a href="https://help.apple.com/itc/booksassetguide/en.lproj/itc55b3ca2c6.html">简中代码 ↗</a><a href="https://itunespartner.apple.com/books/support/4850-create-apple-books-account">个人开户 ↗</a><a href="https://authors.apple.com/support/4574-publish-book-from-web">提交步骤 ↗</a><a href="https://itunespartner.apple.com/books/support/37-book-availability">售书地区 ↗</a><a href="https://authors.apple.com/measure">版税 ↗</a><a href="https://itunespartner.apple.com/books/support/44-payments">付款 ↗</a></div></div></details>
@@ -385,7 +415,7 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
 <details class="bookrow" data-yes="cn" data-maybe="" data-type="0" data-rank="first"><summary><b>清华大学出版社</b><span>简中 · 选题审核</span><small>技术书先投选题，问是否承接数字首发</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>官网下载选题意向登记表。数字出版物投稿邮箱为 wenyh@tup.tsinghua.edu.cn。提交明确读者、竞品差异、目录、代表章节和实验结果，说明哪些段落由 AI 起草、哪些表达和实验由本人完成。</p><p>询问是否接收个人和相应 AI 用法，能否仅发数字版、是否向作者收费、哪些平台分销、由谁审校、如何结算。投稿入口没有承诺录用或版税。没有选题反馈前，先停在样章。</p></div><div class="booklinks"><a href="https://www.tup.tsinghua.edu.cn/contactus/welcome">投稿与表格 ↗</a><a href="https://www.tup.tsinghua.edu.cn/aboutus/cbsjj">机构介绍 ↗</a></div></div></details>
 <details class="bookrow" data-yes="cn" data-maybe="" data-type="0" data-rank="first"><summary><b>微信读书</b><span>简中 · 版权合作</span><small>可以向版权团队提案，未见个人自助定价入口</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>官网列出 wereadhezuo@tencent.com。主题可写“【内容合作】内容方名称”。先沟通作品和合作模式，签约后提供源文件，由平台制作上架、推广、结算。若已签出版方，先查数字权由谁负责，避免重复授权。</p><p>先问是否接个人首发、AI 参与说明、出版资料与样章条件。分清单本购买、会员阅读和活动收入怎样计，争取按期报表。官网没有承诺收纯 AI 稿、买断或给固定分成。</p></div><div class="booklinks"><a href="https://cdn.weread.qq.com/app/weread_setting_connect_us.html">微信读书商务合作 ↗</a></div></div></details>
 <details class="bookrow" data-yes="cn" data-maybe="ai" data-type="1" data-rank="first"><summary><b>掘金小册</b><span>技术 · 线上独家</span><small>公开指引列明三年独家，相同和相似内容均受限</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>从官方更新页的“小册作者申请”进入问卷。公开流程为选题申请、编辑沟通、大纲通过后交 3 篇样章、编审与发布。没有看到明确接收外部 AI 主导正文的承诺。准备原创性、授权和技术验证记录，先说明生成比例与方式。</p><p>内容著作权归作者。按公开指引，自上线正式发售起 3 年内，平台独家在线发布销售，其他渠道不得在线出版或售卖相同或相似内容。传统机构纸书另有例外。作者按扣除折扣及分销后的金额分 70%，完稿后按月结算。以新签合同为准，先追问代码、示例和历史试读能否保留。</p></div><div class="booklinks"><a href="https://juejin.cn/book/m/6844723704639782920/section/6844723704761417742">作者申请指引 ↗</a><a href="https://juejin.cn/book/6844723704639782920/section/6844723704753029133">投稿流程 ↗</a><a href="https://juejin.cn/book/6844723704639782920/section/6844723704757223432">版权与独家 ↗</a><a href="https://juejin.cn/book/6844723704639782920/section/6844723704753029128">结算公式 ↗</a><a href="https://juejin.cn/book/7639017024882278440">小册实例 ↗</a></div></div></details>
-<details class="bookrow" data-yes="cn" data-maybe="" data-type="3" data-rank="first"><summary><b>小红书</b><span>推广 · 先查类目</span><small>所列电子资源固定自动发货，整书准入另核</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>官方规范对已开放的模板、课件、头像壁纸等电子资源规定自动发货，并要求交付有记录。条款禁止盗版书籍，未确认个人店可以出售原创整本电子书。先问清合法类目、经营主体、出版资质和 AI 标识。未获确认前不挂 PDF。</p><p>可公开独立验证过的技术笔记和获授权的短摘，记录读者需求。获准后选用站内合规商品。自营实体书核出版物经营许可。不要把整书改名成模板，或私信导流收费。</p></div><div class="booklinks"><a href="https://school.xiaohongshu.com/rule/detail/26/119683">电子资源规范 ↗</a><a href="https://school.xiaohongshu.com/rule/detail/119682">准入 ↗</a><a href="https://school.xiaohongshu.com/rule/detail/914">行业资质 ↗</a></div></div></details>
+<details class="bookrow" data-yes="cn" data-maybe="self auto wide ai" data-type="3" data-rank="first"><summary><b>小红书</b><span class="xhFlag">红黄线 · 先查类目</span><small>个人店入驻免选类目，整书直售待核，课件需审核</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p><strong>红线</strong>　整书不能只改名为课件，勿错放类目或引导站外收款。<strong>黄线</strong>　整本 PDF、EPUB 的个人销售资格、AI 主导正文、非独家和自动交付均待核。</p><p>经准入的电子资源可自动发网盘链接。月如风和小熊饼干_的 Java 商品都显示付款后自动发货，无法由此判断两店主体、后台类目或个人卖书资格。</p></div><div class="booklinks"><a href="#xiaohongshu">个人店与保证金 ↓</a><a href="#xhCases">两店销量 ↓</a><a href="#revision">改稿与自查 ↓</a><a href="https://school.xiaohongshu.com/rule/detail/26/119683">商品规范 ↗</a></div></div></details>
 <details class="bookrow" data-yes="cn" data-maybe="" data-type="0" data-rank="other"><summary><b>山东文艺出版社</b><span>书稿 · 编辑筛选</span><small>有明确的个人投稿要求，数字单发待问</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>适合文艺书稿。按官方投稿须知准备作者简介、联系方式、内容简介和正文。可交完整稿件，若只提交部分，须达到 5,000 字。官方写明一个月无反馈视为未采纳。</p><p>投稿前先查 AI 稿接收、首发与一稿多投要求。录用纸书、单发电子书和取得销售分成是三件事。数字权、费用、发行渠道及下架办法应分别写进合同。</p></div><div class="booklinks"><a href="https://www.sdwypress.com/column/32.html">投稿须知 ↗</a></div></div></details>
 <details class="bookrow" data-yes="cn" data-maybe="" data-type="0" data-rank="other"><summary><b>重庆大学出版社</b><span>出版 · 问选题</span><small>可问数字出版中心是否适配专业实务书</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>出版社有选题投稿入口，旗下电子音像出版社介绍列有网络出版服务许可经历。可询问具有原创实验、代码和教学案例的技术书由哪个主体承接。</p><p>先查实际签约主体名称、当前许可范围及有效期。历史获证记录不能代替在有效期内的审核。未确认纯 AI、个人整书自售、只发电子版或固定版税。</p></div><div class="booklinks"><a href="https://www.cqup.com.cn/index.php?a=lists&amp;c=index&amp;catid=78&amp;m=content">投稿入口 ↗</a><a href="https://www.cqup.com.cn/index.php?a=lists&amp;c=index&amp;catid=93&amp;m=content">数字出版机构 ↗</a><a href="https://www.nppa.gov.cn/bsfw/cyjghcpcx/wlcb/index.html">许可查询 ↗</a></div></div></details>
 <details class="bookrow" data-yes="cn" data-maybe="" data-type="0" data-rank="other"><summary><b>图灵社区</b><span>合同 · 学会看条款</span><small>一个合同可以约定多个下游，先核当前业务</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>公开的《数字出版授权合同》范本涉及信息网络传播、汇编、第三方转授和纸质出版优先权。用它逐项问清下游平台和既有合同有无冲突。</p><p>该范本按实际销售收入的 70% 计算，涉及促销权限、半年报表、三年期与后续自动延长。仅作读合同练习，不能当作当期报价、正在征稿或接受 AI 原稿的证据。</p></div><div class="booklinks"><a href="https://www.ituring.com.cn/figures/%E6%95%B0%E5%AD%97%E5%87%BA%E7%89%88%E6%8E%88%E6%9D%83%E5%90%88%E5%90%8C%E8%8C%83%E6%9C%AC-%E5%9B%BE%E7%81%B5%E7%A4%BE%E5%8C%BA.pdf">合同范本 ↗</a><a href="https://www.ituring.com.cn/book">图书频道 ↗</a></div></div></details>
@@ -410,6 +440,61 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
 <details class="bookrow" data-yes="" data-maybe="" data-type="5" data-rank="other"><summary><b>Google Play 图书</b><span>大陆直售 · 暂停</span><small>未见中国大陆列在卖家注册和付款支持名单</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>有简中书可读和作者本人可以开店是不同条件。以真实经营所在地、收款信息逐列核对官方国家或地区表。别借名、借地址或跨区伪报。</p><p>如出版方持有合法发行权，可问其合作范围。非独家与多数合格市场 70% 的收入分成本身无法解决大陆个人注册问题，低质量或重复内容也可能不通过。</p></div><div class="booklinks"><a href="https://support.google.com/books/partner/table/6052428?hl=en">地区表 ↗</a><a href="https://support.google.com/books/partner/answer/3324395?hl=en">出版关系 ↗</a><a href="https://support.google.com/books/partner/answer/9331459?hl=en">分成 ↗</a><a href="https://support.google.com/books/partner/answer/1067634?hl=en">内容 ↗</a></div></div></details>
 <details class="bookrow" data-yes="cn" data-maybe="" data-type="5" data-rank="other"><summary><b>湖北扬子江影音</b><span>出版服务 · 先报价</span><small>有个人整稿流程，零预付目标下不优先</small><i aria-hidden="true"></i></summary><div class="bookbody"><div><p>检索到的公开流程提到个人电子书、Word 或 PDF、身份证明和出版授权，按内容及设计等另行报价。原网页直连不稳定，未独立核实许可证现状。</p><p>先查实际签约主体、许可范围、费用、AI 政策和可售渠道，不提前寄交敏感证件。不把付费出版当作卖出版权。本研究以零新增预算为前提，未将此类服务纳入收益预测。</p></div><div class="booklinks"><a href="https://ebook.hbyzjyy.cn/faq.html">流程与报价 ↗</a><a href="https://www.nppa.gov.cn/bsfw/cyjghcpcx/wlcb/index.html">许可查询 ↗</a></div></div></details></div>
 <div class="bookend"><button type="button" id="bookmore" class="btn">展开全部渠道</button></div>
+</div>
+<div class="bookminor" id="xiaohongshu">
+<div class="title"><div><h3>小红书个人店，可以直接卖电子书吗？</h3><p>2026 年 12 月 30 日核对 · 中国大陆个人卖家 · AI 主导的技术书</p></div><a class="jump" href="#revision">看改稿方案 ↓</a></div>
+<div class="xhLead"><strong>可以先开个人店。整书直售还要确认经营权限，先保留书稿。</strong>
+<p>个人店入驻时无须选类目，开店后自动获得免资质类目的经营权限。在<a href="https://zhaoshang.xiaohongshu.com/merchant/materials-and-cost?jumpFrom=personal-card">个人店类目查询器 ↗</a>搜“电子书”，精确命中的是保护套、灯和手写笔等配件，还会推荐模板、课件。本次未找到明确面向整本 PDF / EPUB 的选项。搜索结果无法证明全面禁售，也不能替代准入审核。</p></div>
+<div class="xhGrid">
+<article class="xhRed"><h4>红线 · 遇到这些做法就停</h4>
+<ul><li><b>错放类目。</b>整书换个封面就挂成课件、模板或实物，或在需要资质时无证上架。</li>
+<li><b>侵权或泄密。</b>转卖付费课程、复制无授权的代码和插图，或在样例中夹带公司内部文档、客户订单和密钥。</li>
+<li><b>违规交易。</b>伪造流水，借私信或网盘引导站外收款，交付空链接再索要费用。不要承诺终身更新。</li>
+<li><b>隐瞒生成方式。</b>虚称全手写，或恶意去除 AI 标识。发布生成合成内容时按规定主动声明并使用平台标识功能。</li></ul>
+<div class="booklinks"><a href="https://school.xiaohongshu.com/rule/detail/3505">错放类目 ↗</a><a href="https://school.xiaohongshu.com/rule/detail/2800">盗版与资质 ↗</a><a href="https://school.xiaohongshu.com/rule/detail/106/3339">交易导流 ↗</a><a href="https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm">AI 标识第十条 ↗</a></div></article>
+<article class="xhYellow"><h4>黄线 · 先拿到明确答复</h4>
+<ul><li><b>整书直售。</b>向平台说明是可独立阅读的整本电子书，请它给出具体类目、个人主体要求和所需许可。核对谁承担网络出版、审校和发行责任。</li>
+<li><b>成人编程课件。</b>单独问 Java 教学材料能否归入课件、能否附源码，有无邀约或自荐渠道。页面列了销售流水，零流水新店的替代材料待核。</li>
+<li><b>AI 与授权。</b>核对 AI 主导正文是否接收、如何标识、能否多平台售卖。签过独家协议要看相似内容和改编范围。</li>
+<li><b>付款前。</b>核实实际保证金、技术服务费、结算和退款规则。有人声称交钱就能开类目时，先向平台核验。</li></ul>
+<div class="booklinks"><a href="#publishing">出版与经营资质 ↓</a><a href="#licenses">独家范围 ↓</a><a href="#xhCheck">逐项排查 ↓</a></div></article>
+</div>
+<h4 class="xhHead">个人店申请课件权限，要准备什么？</h4>
+<div class="breadFacts">
+<div><span>01　开个人店</span><b>入驻无须选择类目</b><p>个人身份可用有效大陆二代身份证正反面和人脸验证申请。官网显示可 0 元入驻。后续经营涉及的保证金另算。</p></div>
+<div><span>02　申请课件类目</span><b>平台邀约 · 需审核</b><p>官网选「电子资源 → 课件/教案/手抄报」，列出电子资源合规经营承诺书及小红书或第三方店铺 GMV 流水。查询页未列具体销售额和统计期。</p></div>
+<div><span>03　核对资金占用</span><b>本次预查保证金 ¥500</b><p>仅限上述个人店课件查询，符合条件关店可退。服务费栏显示 “-%”，不能按零费率算。以本店后台实际应缴和试运营资格为准。</p></div>
+</div>
+<div class="booklinks breadlinks"><a href="https://zhaoshang.xiaohongshu.com/merchant/login">招商官网 ↗</a><a href="https://school.xiaohongshu.com/rule/detail/119682">电子资源准入 ↗</a><a href="https://school.xiaohongshu.com/rule/detail/49587">合规承诺函 ↗</a><a href="https://school.xiaohongshu.com/rule/detail/27/119848">保证金规范 ↗</a><a href="https://ark.xiaohongshu.com/app-seller/category-qualification">千帆类目资质 ↗</a></div>
+<div class="breadCols"><div><h4>没有历史销售额怎么办？</h4><p>在千帆「类目资质管理」查看新增类目。有自荐入口再按要求申请。<a href="https://school.xiaohongshu.com/rule/detail/28/3020?entry=00020002&amp;jumpFrom=ark">普通邀约与定向邀约 ↗</a>的开放方式不同。先问是否有新店通道、能否提交原创样章和代码演示。拒绝购买流水或付费代开。</p>
+<p>试运营免押要同时核对店型、历史累计销售结算金额低于 1 万元、未涉及特殊管控类目及无资金风险。这里的 1 万元是试运营条件，不能当作课件流水门槛。该类目是否适用免押仍待核。</p></div>
+<div><h4>获准后，谁来发货？</h4><p>按<a href="https://school.xiaohongshu.com/lesson/normal/6ca7a4b3836c47b4bbe770fb4c376c65">官方教程 ↗</a>，在千帆商品规格填有效网盘链接和提取说明。买家付款后，平台通过订单详情和客服消息卡片发送领取信息。Mac mini 可以关机，文件仍需在线可用。</p>
+<p>按<a href="https://school.xiaohongshu.com/rule/detail/26/119683">电子资源商品规范 ↗</a>写清适用对象、学科、教材关联、数量、格式、兼容性、权限和期限。用未登录的设备测试下载与解压，定期检查链接，保留交付记录并处理售后。</p></div></div>
+<h4 class="xhHead" id="xhCases">两件在售的 Java 资料，公开页能证明什么？</h4>
+<div class="breadTable"><table aria-label="小红书公开商品快照"><thead><tr><th>店铺与商品</th><th>标价</th><th>已售</th><th>商品页显示的交付方式</th></tr></thead><tbody>
+<tr><td><a href="https://www.xiaohongshu.com/pc/goods/6856881f48753b0001abba21">月如风 · 黑马点评魔改优化 ↗</a></td><td>¥19.90</td><td>6,812</td><td>付款后自动发货。标题提到语雀和 PDF，实际领取方式未核实。</td></tr>
+<tr><td><a href="https://www.xiaohongshu.com/pc/goods/6a62ba71480b5a0001435c21">小熊饼干_ · Java + Agent 八股 ↗</a></td><td>¥29.99</td><td>1,355</td><td>付款后自动发货。参数写明网盘，使用场景为“课件教案”。</td></tr>
+</tbody></table></div>
+<p class="hint">以上为核对当天的页面数字。未下单，未核得两店的主体类型、后台类目、实际缴款或 AI 使用情况。“课件教案”是使用场景，无法证明商家选择了该类目。标价和累计已售不能推算月收入或实际利润。</p>
+</div>
+<div class="bookminor" id="revision">
+<div class="title"><div><h3>后续怎么改书？先把一章做扎实</h3><p>以 Java 退款系统为例。下面是改稿建议，不代表已完成实验或取得销售许可。</p></div><a class="jump" href="#xhCheck">去勾选待核项 ↓</a></div>
+<div class="xhPlan">
+<div><h4>01　保留整书作为主版本</h4><p>围绕一个问题串起全书。用户点了两次退款，支付渠道又超时，系统凭什么知道该不该再退？先画出请求、受理、渠道结果和对账的时间线。每章解决其中一个决策，写清选过哪些方案、放弃了什么、为什么。</p></div>
+<div><h4>02　把最难的一章做成样章</h4><p>用虚构的 100 元订单，先发起 30 元退款。让相同请求重放两次，再发起另一笔合法的 20 元部分退款。读者先推演，再对照日志。两笔都成功时，累计应退 50 元。解释为什么仅按订单号去重会挡住第二笔。</p></div>
+<div><h4>03　通过准入后再做独立练习</h4><p>把样章拆为时序图、可填写的状态表、Java 小实验和答案解析。让读者模拟重复回调、超时后回查和对账差异。课件单独就能完成练习，整书仍保留长篇论证。确认源码可附送、权利不冲突后再组合。</p></div>
+</div>
+<div class="breadCols"><div><h4>怎样减少后续答疑</h4><p>先在 16 GB Mac mini 用本地 Java 测试和模拟支付接口跑一章。固定 JDK 版本，列一条启动命令、预期输出、常见错误和版本号。无需真金交易。请试读者独立复现，能讲清“超时为什么不能直接判失败”再扩写。</p>
+<p>公开笔记只用自制情境和独立小题，问“只用订单号去重，第二次部分退款怎么办？”记录读者卡住的步骤。先核首发条款，获准后再挂站内商品。</p></div>
+<div><h4>创意是自己的，怎样体现到成稿？</h4><p>把你决定的情节次序、方案取舍、自己画的图和具体改写，与 AI 初稿逐项对照。保留大纲、关键指令、被否决的方案、版本差异和测试日志。私有 Git 仓库可辅助留证，公开仓库只放有权公开的演示。</p>
+<p>选题由你提出，仍要看成稿中哪些具体表达体现你的独创性。另查第三方代码与配图许可、模型商用条款和平台销售资格。<a href="https://www.court.gov.cn/zixun/xiangqing/497921.html">最高法实施方案 ↗</a>　<a href="#rights">登记与留证 ↓</a></p></div></div>
+<div id="xhCheck" class="xhCheck">
+<div class="title"><h4>上架前排查</h4><div role="group" aria-label="选择商品形态"><button type="button" data-mode="book" aria-pressed="true">整本电子书</button><button type="button" data-mode="lesson" aria-pressed="false">独立课件</button></div></div>
+<p>只勾选已有依据的事项。两条路线分开保存在本机浏览器，勾选结果不代表平台批准。</p>
+<div id="xhList"></div><p aria-live="polite" id="xhStatus"></p>
+<details class="askPlatform"><summary>展开给官方客服的咨询文案</summary><p id="xhQuestion"></p></details>
+</div>
+<div class="booklinks breadlinks"><a href="#bookmap">回渠道筛选 ↑</a><a href="#xiaohongshu">回红黄线 ↑</a><a href="#mianbaoduo">比较面包多 ↓</a><a href="#manuscript">投稿防骗 ↓</a></div>
 </div>
 <div class="bookminor" id="mianbaoduo">
 <div class="title"><div><h3>面包多专题 · 技术电子书能自己卖吗？</h3><p>2026 年 12 月 30 日核对　·　个人卖家　·　PDF 与配套代码</p></div><a class="jump" href="#manuscript">先做防骗检查 ↓</a></div>
@@ -480,7 +565,7 @@ nav{gap:17px}#projects{padding-top:29px}.title .jump{margin-top:8px}
 <div class="bookdemo">
 <div><div class="brow">选题示例　/　M4 · 16 GB · 256 GB</div><h3>《别把浏览当销量》</h3><p>给第一次卖数字产品的开发者。用一个小案例讲清重复上架、免费引流款、上线时间和退款如何改变回本判断。读者跟着算完，能决定下一件商品要不要做。</p><p><a href="#sample">本页 435 款样本演示 ↑</a></p></div>
 <div><h4>先交给读者一张能算清的表</h4><p>做 12 行虚构商品数据，故意放一条重复记录、一件免费试用和一次退款。给出错误算法、修正过程和核对答案。AI 提出反例、补测试，作者自己确定口径、写解释并验算。仅使用有权公开的数据和代码。</p>
-<h4>拆成不同用途的三个尝试</h4><p>小红书演示“同一款上架两次会高估多少”。掘金用一篇独立技术文讲去重，先问能否投小册。图书版再讲样本偏差、定价和回本。先核首发与改编权，未经允许不跨站复制付费正文。</p>
+<h4>拆成不同用途的三个尝试</h4><p>技术书可先看<a href="#revision">退款案例改稿方案 ↑</a>。若写市场分析书，小红书可演示“同一款上架两次会高估多少”。掘金用一篇独立技术文讲去重，先问能否投小册。图书版再讲样本偏差、定价和回本。先核首发与改编权，未经允许不跨站复制付费正文。</p>
 <h4>给写作设上限</h4><p>头两小时只做样章与选题说明。先看能否获得一个编辑的进一步反馈，或两名目标读者独立算完且愿按报价买。通过后再安排 20 小时做一册短实战书，含首次获客。若另需 3 小时修订，按每小时 50 元和每份净分成 10 元，至少 115 份才能回收时间。假设目标页付款率 1%，约需 11,500 名有效访客。没有证据前不扩写。</p></div>
 </div></div>
 <details class="explain"><summary>给出版方或微信读书的第一封询问信，应该写什么？</summary>
@@ -687,7 +772,7 @@ function reviewDesk(id, title, keys, mount, onChange, kind=''){
  let cat=start;
  const tips='<div class="quick"><button type="button" data-preset="direct">国内个人自动交付</button><button type="button" data-preset="full">国内个人自动交付 ＋ 非独家 ＋ AI 申报</button></div>';
  const options=definitions.map(([k,label])=>'<label><input type="checkbox" value="'+k+'">'+label+'</label>').join('');
- desk.innerHTML=(isBook?tips+'<div class="reviewOptions" role="group" aria-label="叠加电子书筛选条件"><b>同时满足</b>'+options+'<label class="allowPending"><input type="checkbox" value="pending">包含待核</label></div><details class="deskInfo"><summary>筛选依据与使用说明</summary><p>勾选的条件须同时满足。默认只看已查到依据的渠道。“包含待核”会列出还需询问的条件。交付指下载文件或领取链接，不含仅在书城阅读。个人可申请不代表整本书获准销售，须另核<a href="#publishing">出版资质</a>。普通 KDP 与 Select 的授权不同。切换排查进度会显示对应的全部标记，清除当前条件，不删除进度。</p></details>':'')+
+ desk.innerHTML=(isBook?tips+'<div class="reviewOptions" role="group" aria-label="叠加电子书筛选条件"><b>同时满足</b>'+options+'<label class="allowPending"><input type="checkbox" value="pending">包含待核</label></div><details class="deskInfo"><summary>筛选依据与使用说明</summary><p>勾选的条件须同时满足。默认只看已查到依据的渠道。“包含待核”会列出还需询问的条件。小红书按整书直售判断，课件有自动交付功能，整书条件仍待核。交付指下载文件或领取链接，不含仅在书城阅读。个人可申请不代表整本书获准销售，须另核<a href="#publishing">出版资质</a>。普通 KDP 与 Select 的授权不同。切换排查进度会显示对应的全部标记，清除当前条件，不删除进度。</p></details>':'')+
  '<div class="toolLine" role="group" aria-label="'+title+'排查进度">'+views.map((v,i)=>'<button type="button" data-view="'+i+'">'+v+'</button>').join('')+
  (!isPath?'<input type="search" aria-label="搜索'+title+'" placeholder="搜索'+title+'" class="reviewSearch" maxlength="60">':'')+
  '<button type="button" class="neutral" data-reset>重置筛选</button></div>'+
@@ -1196,5 +1281,36 @@ function breadSum(){
 }
 $('breadPrice').oninput=$('breadOrders').oninput=$('breadInput').oninput=breadSum;
 breadSum();
+;(()=>{
+ const key='income-guide:xhs-check:v1';
+ const shared=['已核正文、配图和代码授权，移除隐私与内部资料','已记录 AI 参与范围、本人的独创表达和标识方式','已确认独家范围、实际费用、退款与售后责任'];
+ const routes={
+ book:['平台书面确认个人可售整本电子书和对应类目','已明确审校、出版、发行的责任主体和所需资质','已核准整书的交付方式，验证读者能阅读和下载',...shared],
+ lesson:['已确认成人 Java 课件与源码适用的类目并获准经营','已核邀约方式、流水要求和承诺书，材料真实有效','已验证网盘自动交付、提取说明、兼容性和有效期',...shared]
+ };
+ const intro='您好，我是个人卖家，计划销售面向成人的 Java 退款系统设计资料。选题由我提出，主要正文由 AI 生成，我会如实说明个人编排、修改和验证情况。';
+ const end='请问 AI 生成内容如何标识，能否非独家销售，实际保证金、技术服务费和自动交付条件是什么？烦请提供对应的规则链接或申请入口。';
+ let mode='book', marks={book:[],lesson:[]},memory=false;
+ try{
+  const data=JSON.parse(localStorage.getItem(key)||'{}');
+  if(data.mode==='lesson')mode='lesson';
+  for(const k of Object.keys(routes))if(Array.isArray(data[k]))marks[k]=data[k].filter(n=>Number.isInteger(n)&&n>=0&&n<routes[k].length);
+ }catch{memory=true}
+ const btns=[...$('xhCheck').querySelectorAll('[data-mode]')];
+ function status(){
+  try{localStorage.setItem(key,JSON.stringify({...marks,mode}))}catch{memory=true}
+  const left=routes[mode].filter((v,i)=>!marks[mode].includes(i));
+  $('xhStatus').textContent=(left.length?'还有 '+left.length+' 项待核。下一项为「'+left[0]+'」。':'清单已核完。发布前复查最新规则、商品审核和实际权限。')+(memory?' 本次进度无法持久保存。':'');
+ }
+ function show(){
+  btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+  $('xhList').innerHTML=routes[mode].map((t,i)=>'<label><input type="checkbox" value="'+i+'" '+(marks[mode].includes(i)?'checked':'')+'>'+t+'</label>').join('');
+  $('xhQuestion').textContent=intro+(mode==='book'?'交付为可独立阅读的整本 PDF 或 EPUB。个人店能否直接销售？需要选择哪个具体类目，谁负责审校和出版，应提供哪些许可或授权？':'交付为独立讲义、练习表、模拟实验及答案，可否附示例源码并使用课件类目？新店暂无历史销售流水时有何申请方式或可替代材料？')+end;
+  status()
+ }
+ btns.forEach(b=>b.onclick=()=>{mode=b.dataset.mode;show()});
+ $('xhList').onchange=()=>{marks[mode]=[...$('xhList').querySelectorAll(':checked')].map(x=>+x.value);status()};
+ show()
+})();
 </script>
 </body></html>
